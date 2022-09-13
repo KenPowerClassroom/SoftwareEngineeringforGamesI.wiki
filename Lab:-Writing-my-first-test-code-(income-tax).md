@@ -102,12 +102,23 @@ Mary  €50,000   €14,640
 4. You should probably check your program again with the example incomes to make sure the program still works
 5. *Refactor* the program so that the PRSI is calculated in a separate function.
 6. You should probably check your program again with the example incomes to make sure the program still works.
-7. Is there any way to automate the checks, so we don't have to manually type in all the examples every time we make a change to the code?
+
+copy your code, then go to this [blackboard assignment](https://blackboard.itcarlow.ie/webapps/assignment/uploadAssignment?content_id=_805294_1&course_id=_6113_1&group_id=&mode=cpview).
+
+click the "write submission" button and paste there (*do not attach a file*
+
+![image](https://user-images.githubusercontent.com/105429/189952778-28b0c520-8e3a-4c34-abc9-b6f119fbda59.png)
+
+
+* Is there any way to automate the checks, so we don't have to manually type in all the examples every time we make a change to the code?
+
 
 ## Use assertion
 
 [[Assertions]]
 
-* Write an assertion in your program to check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
+* Write an assertion in your program to automatically check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
+
+When finished copy and paste your code to [this assignment](https://blackboard.itcarlow.ie/webapps/assignment/uploadAssignment?content_id=_805295_1&course_id=_6113_1&group_id=&mode=cpview).
 
 
