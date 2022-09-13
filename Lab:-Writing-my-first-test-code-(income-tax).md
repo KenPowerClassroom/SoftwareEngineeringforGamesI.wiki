@@ -8,7 +8,7 @@
 Your income is taxed at 20%, so John, earning €10000 in a year will pay €2,000 in income tax:
 ` 10,000 x 20% = €2,000`
 
-However, if you earn more than €36,800, the money you earn *above* €36,000 is taxed at 40%, so Mary, earning €50,000,
+However, if you earn more than €36,800, the money you earn *above* €36,800 is taxed at 40%, so Mary, earning €50,000,
 pays €12,640 income tax.
 
 ```50,000 - 36,800 = 13,200
@@ -18,6 +18,8 @@ pays €12,640 income tax.
 
 €7360 + €5280 = €12,640
 ```
+
+**If someone earns €41,800, how much income tax is paid**
 
 ### Tax credits
 
@@ -94,18 +96,18 @@ Mary  €50,000   €14,640
 ```
 # Exercise
 
-1. Write a C++ programme that asks the user for their income and then calculate and displays their tax-bill.
-2. Check your programme with the example incomes from Peter, John, Alice and Mary. Does the programme give the correct answers?
-3. *Refactor* the programme so that the income tax is calculated in a separate function.
-4. You should probably check your programme again with the example incomes to make sure the programme still works
-5. *Refactor* the programme so that the PRSI is calculated in a separate function.
-6. You should probably check your programme again with the example incomes to make sure the programme still works.
+1. Write a C++ program that asks the user for their income and then calculate and displays their tax-bill.
+2. Check your program with the example incomes from Peter, John, Alice and Mary. Does the program  give the correct answers?
+3. *Refactor* the program so that the income tax is calculated in a separate function.
+4. You should probably check your program again with the example incomes to make sure the program still works
+5. *Refactor* the program so that the PRSI is calculated in a separate function.
+6. You should probably check your program again with the example incomes to make sure the program still works.
 7. Is there any way to automate the checks, so we don't have to manually type in all the examples every time we make a change to the code?
 
 ## Use assertion
 
 [[Assertions]]
 
-* Write an assertion in your programme to check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
+* Write an assertion in your program to check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
 
 
