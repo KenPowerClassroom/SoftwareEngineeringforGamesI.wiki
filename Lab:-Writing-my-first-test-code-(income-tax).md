@@ -40,10 +40,10 @@ This is 4% of your total income, but only people earning more than €18,304 hav
 So Mary should pay `(50,000 x  4% = 2,000)` €2,000 in PRSI. So Mary's total tax bill would be 
 
 ```
-income tax 12,640
+income tax 10,940
 PRSI        2,000
            ------
-          €14,640
+          €12,940
 ```
 
 Peter and John earn less than €18,304, so do not have to pay PRSI.
@@ -92,7 +92,7 @@ in summary, the tax bills for our example workers are
 Peter  €8,000        €0
 John  €10,000      €300
 Alice €25,000    €4,300
-Mary  €50,000   €14,640
+Mary  €50,000   €12,940
 ```
 # Exercise
 
