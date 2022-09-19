@@ -44,8 +44,9 @@ Add the following asserts to test for this behaviour. Then check that the tests 
  _ASSERTE(fizzbuzz(15) == "fizzbuzz")
  _ASSERTE(fizzbuzz(30) == "fizzbuzz")
 
-
 ```
+
+7. Modify the function so the new tests pass.
 
 8. Copy and paste the contents of your code file to corresponding Blackboard Labwork assignment. 
 
