@@ -77,8 +77,6 @@ For example, “somepassword” should have an error message:_ “Password must 
 
 If you've written code for the "at least one capital letter" situation, you will probably have failed the "somepassword" assert you created earlier. Think about how the "somepassword" assert could be written so it does not fail when you add more rules.  
 
-5. The password must contain at least one special character. If it is not met, then the following error message should be returned: _“password must contain at least one special character”_
-
-
+5. The password must contain at least one special character one of: +_-*&^%$€!". If it is not met, then the following error message should be returned: _“password must contain at least one special character(+_-*&^%$€!")”_
 
 8. Copy and paste the contents of your code file to corresponding Blackboard Labwork assignment. 
