@@ -77,7 +77,7 @@ Requirements
 
 3. The validation function should handle multiple validation errors. i.e. if the password is less than 8 characters and contains less than 2 numbers
 
-For example, “somepassword” should have an error message:_ “Password must be at least 8 characters\nThe password must contain at least 2 numbers”_ . write an assert for this case.
+For example, “passwd” should have an error message:_ “Password must be at least 8 characters\nThe password must contain at least 2 numbers”_ . write an assert for this case.
 
 4. The password must contain at least one capital letter. If it is not met, then the following error message should be returned: _“password must contain at least one capital letter”_
 
