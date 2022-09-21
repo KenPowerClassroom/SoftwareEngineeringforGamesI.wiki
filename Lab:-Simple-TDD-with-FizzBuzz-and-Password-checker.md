@@ -9,18 +9,24 @@ Requirements
 you should create an assert to check that the function works correctly when you finish. So put the following check as the first line in your `main()`
 
 ```
- _ASSERTE(fizzbuzz(1) == "1")
+ _ASSERTE(fizzbuzz(1) == "1");
 ```
 
 2. Write an empty “fizzBuzz” function that return a empty string. Run the program, did the assert fail? Good, that means that your test works.
 
 3. Modify the function so the test(assert) passes ([hint](https://en.cppreference.com/w/cpp/string/basic_string/to_string)). 
 
+3. add this assert, make sure it passes.
+
+```
+ _ASSERTE(fizzbuzz(2) == "2");
+```
+
 4. One of the rules of fizzbuzz is that numbers which are multiples of 3 return "fizz". Add the following asserts to test for this behaviour. Then check that the tests fail.
 
 ```
- _ASSERTE(fizzbuzz(3) == "fizz")
- _ASSERTE(fizzbuzz(27) == "fizz")
+ _ASSERTE(fizzbuzz(3) == "fizz");
+ _ASSERTE(fizzbuzz(27) == "fizz");
 
 ```
 
@@ -29,8 +35,8 @@ you should create an assert to check that the function works correctly when you 
 6. The next rule of fizzbuzz is that numbers which are multiples of 5 return "buzz". Add the following asserts to test for this behaviour. Then check that the tests fail.
 
 ```
- _ASSERTE(fizzbuzz(5) == "buzz")
- _ASSERTE(fizzbuzz(25) == "buzz")
+ _ASSERTE(fizzbuzz(5) == "buzz");
+ _ASSERTE(fizzbuzz(25) == "buzz");
 
 ```
 
@@ -41,14 +47,14 @@ you should create an assert to check that the function works correctly when you 
 Add the following asserts to test for this behaviour. Then check that the tests fail.
 
 ```
- _ASSERTE(fizzbuzz(15) == "fizzbuzz")
- _ASSERTE(fizzbuzz(30) == "fizzbuzz")
+ _ASSERTE(fizzbuzz(15) == "fizzbuzz");
+ _ASSERTE(fizzbuzz(30) == "fizzbuzz");
 
 ```
 
 7. Modify the function so the new tests pass.
 
-8. Copy and paste the contents of your code file to corresponding Blackboard Labwork assignment. 
+8. Add your code file to corresponding Blackboard Labwork assignment. 
 
 
 ***
@@ -79,4 +85,4 @@ If you've written code for the "at least one capital letter" situation, you will
 
 5. The password must contain at least one special character one of: +_-*&^%$€!". If it is not met, then the following error message should be returned: _“password must contain at least one special character(+_-*&^%$€!")”_
 
-8. Copy and paste the contents of your code file to corresponding Blackboard Labwork assignment. 
+8. Upload your code file to corresponding Blackboard Labwork assignment. 
