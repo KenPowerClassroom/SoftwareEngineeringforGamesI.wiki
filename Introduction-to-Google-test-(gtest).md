@@ -45,7 +45,7 @@ In VS select New Project.
 Set Language to C++ and type test in the search box. From the results list, choose Google Test Project.
 Give the test project a name and click OK.
 
-## see `gtest` in action
+## See `gtest` in action
 
 [FizzBuzz Test Driven Development Kata in C++](https://www.youtube.com/watch?v=2hkpC0bsZ8g)
 
