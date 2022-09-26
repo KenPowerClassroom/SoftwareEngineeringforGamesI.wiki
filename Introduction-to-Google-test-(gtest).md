@@ -39,6 +39,15 @@ These assertions do basic true/false condition testing.
 There are also assertions for[ Binary Comparison](https://google.github.io/googletest/reference/assertions.html#boolean) and[ string comparison ](https://google.github.io/googletest/reference/assertions.html#c-strings)and[ floating point numbers](https://google.github.io/googletest/reference/assertions.html#floating-point).
 
 
+## Add a Google Test project in Visual Studio
+
+In VS select New Project.
+Set Language to C++ and type test in the search box. From the results list, choose Google Test Project.
+Give the test project a name and click OK.
+
+## see `gtest` in action
+
+[FizzBuzz Test Driven Development Kata in C++](https://www.youtube.com/watch?v=2hkpC0bsZ8g)
 
 
 
