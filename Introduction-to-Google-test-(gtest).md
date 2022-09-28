@@ -45,6 +45,15 @@ In VS select New Project.
 Set Language to C++ and type test in the search box. From the results list, choose Google Test Project.
 Give the test project a name and click OK.
 
+Make sure the default 'dummy' test is working before you add your own tests.
+*  Build menu/Build solution
+*  Test menu/Run All Tests
+
+If you don't see the image below, don't proceed until you figure out why not
+
+![image](https://user-images.githubusercontent.com/105429/192782295-49df9818-8051-49da-a4bb-19afee88e6de.png)
+
+
 ## See `gtest` in action
 
 [FizzBuzz Test Driven Development Kata in C++](https://www.youtube.com/watch?v=2hkpC0bsZ8g)
