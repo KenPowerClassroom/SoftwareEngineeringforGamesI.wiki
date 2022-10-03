@@ -1,8 +1,9 @@
 # Refactoring
 
-Refactoring is a systematic process of improving code
-without creating new functionality that can transform
-a mess into clean code and simple design.
+Refactoring is a disciplined technique for restructuring an existing body of code, altering its internal structure without changing its external behavior.
+
+Refactoring done well can transform
+an unintelligible mess into clean code and simple design.
 
 ## Dirty Code
 
@@ -169,6 +170,94 @@ void update()
 ```
 
 ## Extract Explaining Variable
+
+Problem: You have an expression that’s hard to understand.
+
+Solution: Place the result of the expression or its parts in separate variables that are self-explanatory.
+
+The main reason for extracting variables is to make a complex expression more understandable, by dividing it into its intermediate parts. These could be:
+
+* Condition of the if() operator
+
+* A long arithmetic expression without intermediate results
+
+* Long multipart lines
+
+```
+		if (bullet.getBody().getGlobalBounds().intersects(followerEnemy[i].getBody().getGlobalBounds()))
+		{
+			score += 10; // 10 points every time the follower enemy is hit
+			bullet.firedFalse();
+			bullet.setPosition(); // places bullet out of the screen
+		}
+```
+
+After Refactoring:
+
+```
+                bulletBounds = bullet.getBody().getGlobalBounds();
+                followerBounds = followerEnemy[i].getBody().getGlobalBounds();
+		
+                if (bulletBounds.intersects(followerBounds))
+		{
+			score += 10; // 10 points every time the follower enemy is hit
+			bullet.firedFalse();
+			bullet.setPosition(); // places bullet out of the screen
+		}
+```
 ## Replace Primitive with Object
+
+Problem: A class (or group of classes) contains a data field represented by a primitive (int, string, double etc). The field has its own behavior and associated data.
+
+Solution: Create a new class, place the old field and its behavior in the class, and store the object of the class in the original class.
+
+With replacement of a data value with an object, we have a primitive field (number, string, etc.) that’s no longer so simple due to growth of the program and now has associated data and behaviors. On the one hand, there’s nothing scary about these fields in and of themselves. However, this fields-and-behaviors family can be present in several classes simultaneously, creating duplicate code.
+
+Therefore, for all this we create a new class and move both the field and the related data and behaviors to it.
+
+```
+class LoginAccount{
+    ...
+    string username;
+    string password;
+    
+    bool isPasswordValid() {...};
+    string printHiddenPassword(){
+       string hiddenPassword="";
+       for(int i =0; i< password.size();i++)
+           hiddenPassword+="*";
+       return hiddenPassword;
+    }
+
+}
+```
+
+After moving password behavior to it's own class:
+
+```
+class LoginAccount{
+    ...
+    string username;
+    Password password;
+}
+ 
+class Password{
+    string password;
+    //...   
+    bool isPasswordValid() {...};
+    string printHiddenPassword(){
+       string hiddenPassword="";
+       for(int i =0; i< password.size();i++)
+           hiddenPassword+="*";
+       return hiddenPassword;
+    }
+
+}
+
+```
+
+Arrays (and other primitive data structures) are also candidates for this refactoring. A `Team` might be represented as an primitive array of `Players`. But a `Team` would also have it's own data and behaviors (Team's color, addPlayer, ...). 
+
+
 ## Remove Control Flag
 ## Separate Query from Modifier
