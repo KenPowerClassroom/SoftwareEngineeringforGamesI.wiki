@@ -260,4 +260,76 @@ Arrays (and other primitive data structures) are also candidates for this refact
 
 
 ## Remove Control Flag
+
+Problem: You have a boolean variable that acts as a control flag.
+
+Solution: Instead of the variable, use break, continue and return.
+
+```
+bool isEnemyinChamber(){
+    bool found = false;
+    for(int i = 0; i < numEnemies; i++)
+        if(! found) // only want to play music once
+            if(chamber.intersects(enemy[i]))
+                playScaryMusic();
+                found = true; 
+            }
+     return found;
+}
+```
+
+```
+bool isEnemyinChamber(){
+    for(int i = 0; i < numEnemies; i++)
+            if(chamber.intersects(enemy[i]){
+                playScaryMusic();
+                health--;
+                return true; // quit for loop
+            }
+    return false;
+}
+```
+
 ## Separate Query from Modifier
+Problem: Do you have a method that returns a value but also changes something?
+
+Solution: Split the method into two separate methods. As you would expect, one of them should return the value and the other performs the change.
+
+This factoring technique implements Command and Query Responsibility Segregation. This principle tells us to separate code responsible for getting data from code that changes something.
+
+Code for getting data is named a query. Code for changing things in the visible state of an object is named a modifier. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s “side effects”, which often leads to runtime errors.
+
+```
+bool isEnemyinChamber(){
+    for(int i = 0; i < numEnemies; i++)
+            if(chamber.intersects(enemy[i])){
+               playScaryMusic();
+               health--
+               return true; // quit for loop
+            }
+    return false;
+}
+
+
+```
+
+```
+bool isEnemyinChamber(){
+    for(int i = 0; i < numEnemies; i++)
+            if(chamber.intersects(enemy[i])){
+               return true; // quit for loop
+            }
+    return false;
+}
+
+void enemyMovesIntoChamber(){
+               playScaryMusic();
+               health--
+}
+
+...
+if(isEnemyinChamber())
+    enemyMovesIntoChamber();
+
+
+```
