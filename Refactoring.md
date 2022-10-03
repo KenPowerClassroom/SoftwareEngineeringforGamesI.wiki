@@ -300,21 +300,25 @@ This factoring technique implements Command and Query Responsibility Segregation
 Code for getting data is named a query. Code for changing things in the visible state of an object is named a modifier. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s “side effects”, which often leads to runtime errors.
 
 ```
-bool isEnemyinChamber(){
+bool enemyInChamber(){
     for(int i = 0; i < numEnemies; i++)
             if(chamber.intersects(enemy[i])){
                playScaryMusic();
-               health--
+               health--;
                return true; // quit for loop
             }
     return false;
 }
 
+if(enemyInChamber() == true)
+    UserAlert("Chamber breached");
 
 ```
 
+The method `enemyInChamber()` is both a query and a modifier, need to seperate in to two methods:
+ 
 ```
-bool isEnemyinChamber(){
+bool isEnemyinChamber(){ //Query Method
     for(int i = 0; i < numEnemies; i++)
             if(chamber.intersects(enemy[i])){
                return true; // quit for loop
@@ -322,14 +326,16 @@ bool isEnemyinChamber(){
     return false;
 }
 
-void enemyMovesIntoChamber(){
-               playScaryMusic();
-               health--
+void enemyMovesIntoChamber(){ //Modifer Method
+    playScaryMusic();
+    health--;
 }
 
 ...
-if(isEnemyinChamber())
+if(isEnemyinChamber()){
     enemyMovesIntoChamber();
+    UserAlert("Chamber breached");
+}
 
 
 ```
