@@ -47,3 +47,128 @@ We will look at these 7 refactoring strategies (although there are [many more](h
 1. Remove Control Flag
 1. Separate Query from Modifier
 
+
+## Replace Magic Literal
+Problem: Your code uses a number that has a certain meaning to it.
+
+Solution: Replace this number with a constant that has a human-readable name explaining the meaning of the number.
+
+```
+double potentialEnergy(mass, height) {
+  return mass * 9.81 * height;
+}
+```
+```
+// after refactoring
+const double STANDARD_GRAVITY = 9.81;
+double potentialEnergy(mass, height) {
+  return mass * STANDARD_GRAVITY * height;
+}
+```
+
+### Benefits
+
+* The symbolic constant can serve as live documentation of the meaning of its value.
+
+* It’s much easier to change the value of a constant than to search for this number throughout the entire codebase, without the risk of accidentally changing the same number used elsewhere for a different purpose.
+
+### Beware
+
+Not all numbers are magical:
+
+```
+double area = 2 * pi * radius  // 2 does not have a meaning,  it's just part of the eqn
+
+for(i = 0; i < size; i++){...}  // the purpose of zero is obvious here 
+```
+
+
+## Rename
+
+Problem: The name of a method doesn’t explain what the method does.
+
+Solution: Rename the method.
+
+```
+double calculate(a, b) {
+  return a + b;
+}
+```
+```
+//after refactoring
+double add(a, b) {
+  return a + b;
+}
+```
+### Benefits
+
+* The code is more readable.
+
+## Extract Method
+
+Problem: You have a long method with code fragments that can be grouped together.
+
+Solution: Move this code to a separate new method (or function) and replace the old code with a call to the method.
+
+The more lines found in a method, the harder it’s to figure out what the method does. This is the main reason for this refactoring.
+
+Besides eliminating rough edges in your code, extracting methods is also a step in many other refactoring approaches.
+
+### Benefits
+
+* More readable code! Be sure to give the new method a name that describes the method’s purpose: createOrder(), renderCustomerInfo(), etc.
+
+* Less code duplication. Often the code that’s found in a method can be reused in other places in your program. So you can replace duplicates with calls to your new method.
+
+* Isolates independent parts of code, meaning that errors are less likely (such as if the wrong variable is modified).
+
+```
+void Game::update()
+// This function takes the keyboard input and updates the game world
+{
+	// update any game variables here ...
+
+	// Player functions
+	myPlayer.playerBoundary();
+	myPlayer.getDirection(); // gets direction of the player
+
+	// Follower enemy functions
+	for (int i = 0; i < MAX_FOLLOWERENEMIES; i++)
+	{
+		followerEnemy[i].followPlayer(myPlayer);
+		followerEnemy[i].collision(myPlayer);
+		followerEnemy[i].loseLives(bullet);
+	}
+
+}
+```
+
+```
+void updatePlayer(){
+	// Player functions
+	myPlayer.playerBoundary();
+	myPlayer.getDirection(); // gets direction of the player
+}
+
+void updateFollower(Follower& follower){
+		follower.followPlayer(myPlayer);
+		follower.collision(myPlayer);
+		follower.loseLives(bullet);
+}
+
+void update()
+// This function takes the keyboard input and updates the game world
+{
+        updatePlayer();
+
+	// Follower enemy functions
+	for (int i = 0; i < MAX_FOLLOWERENEMIES; i++)
+             updateFollower(followerEnemy[i]);
+
+}
+```
+
+## Extract Explaining Variable
+## Replace Primitive with Object
+## Remove Control Flag
+## Separate Query from Modifier
