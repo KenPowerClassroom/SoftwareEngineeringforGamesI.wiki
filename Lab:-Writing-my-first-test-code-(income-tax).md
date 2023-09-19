@@ -96,6 +96,9 @@ Mary  €50,000   €12,940
 ```
 # Exercise
 
+
+
+0. Create a C++ console project called "Lab1-IncomeTax"
 1. Write a C++ program that asks the user for their income and then calculate and displays their tax-bill.
 2. Check your program with the example incomes from Peter, John, Alice and Mary. Does the program  give the correct answers?
 3. *Refactor* the program so that the income tax is calculated in a separate function.
@@ -103,22 +106,16 @@ Mary  €50,000   €12,940
 5. *Refactor* the program so that the PRSI is calculated in a separate function.
 6. You should probably check your program again with the example incomes to make sure the program still works.
 
-copy your code, then go to this [blackboard assignment](https://blackboard.itcarlow.ie/webapps/assignment/uploadAssignment?content_id=_805294_1&course_id=_6113_1&group_id=&mode=cpview).
-
-click the "write submission" button and paste there (*do not attach a file*
-
-![image](https://user-images.githubusercontent.com/105429/189952778-28b0c520-8e3a-4c34-abc9-b6f119fbda59.png)
-
-
 * Is there any way to automate the checks, so we don't have to manually type in all the examples every time we make a change to the code?
+7. Write assertions in your program to automatically check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
 
+When finished, submit your code. Follow these instructions **carefully**:
 
-## Use assertion
-
-[[Assertions]]
-
-* Write an assertion in your program to automatically check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
-
-When finished copy and paste your code to [this assignment](https://blackboard.itcarlow.ie/webapps/assignment/uploadAssignment?content_id=_805295_1&course_id=_6113_1&group_id=&mode=cpview).
-
+1. Go to [this assignment](https://blackboard.itcarlow.ie/webapps/assignment/uploadAssignment?content_id=_925999_1&course_id=_27347_1&group_id=&mode=cpview).
+2. Ignore the "Create Submission" and "Add Comments" buttons.
+3. click "Upload files", then "Browse Local Files"
+4. Navigate to your project and select "Lab1-IncomeTax.cpp"
+5. You submission screen should look like this:
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/82dcaa2e-c3fe-49dd-acf6-46ba629f9b34)
+6. Press "Submit"
 
