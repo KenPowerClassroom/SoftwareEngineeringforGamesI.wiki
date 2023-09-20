@@ -5,7 +5,7 @@
 (these rules are for a single person in 2022)
 
 # Tax rates
-Your income is taxed at 20%, so John, earning €10000 in a year will pay €2,000 in income tax:
+Income is taxed at 20%, so John, earning €10000 in a year will pay €2,000 in income tax:
 ` 10,000 x 20% = €2,000`
 
 However, if you earn more than €36,800, the money you earn *above* €36,800 is taxed at 40%, so Mary, earning €50,000,
@@ -19,7 +19,7 @@ pays €12,640 income tax.
 €7360 + €5280 = €12,640
 ```
 
-**If someone earns €41,800, how much income tax is paid**
+**If someone earns €41,800, how much income tax is paid? Hover for Answer (## €9360)**
 
 ### Tax credits
 
