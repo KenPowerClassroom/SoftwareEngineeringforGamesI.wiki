@@ -31,6 +31,8 @@ And if Mary is an employee, she should play `(12,640 - 1,700 = 10,940)` €10,94
 
 **Peter (an employee), earns €8,000, how much tax should he pay? [Hover for Answer](## "€0, there is no such thing as negative tax")**
 
+For the purpose of this exercise, you can assume *all users are employees*.
+
 ### PRSI
 
 In addition to income tax, there is another income related fee you must pay, called PRSI.
