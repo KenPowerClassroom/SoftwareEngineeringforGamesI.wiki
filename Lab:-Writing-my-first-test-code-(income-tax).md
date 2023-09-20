@@ -19,7 +19,7 @@ pays €12,640 income tax.
 €7360 + €5280 = €12,640
 ```
 
-**If someone earns €41,800, how much income tax is paid? [Hover for Answer](## "€9360")**
+**If someone earns €41,800, how much income tax is paid? [Hover for Answer](## "€9360") **
 
 ### Tax credits
 
