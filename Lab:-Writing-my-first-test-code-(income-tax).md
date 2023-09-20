@@ -19,7 +19,7 @@ pays €12,640 income tax.
 €7360 + €5280 = €12,640
 ```
 
-**If someone earns €41,800, how much income tax is paid? Hover for Answer (## €9360)**
+**If someone earns €41,800, how much income tax is paid? [Hover for Answer](## "€9360")**
 
 ### Tax credits
 
@@ -29,7 +29,7 @@ So if John (income €10,000) is an employee, he should only pay (`2,000 - 1,700
 
 And if Mary is an employee, she should play `(12,640 - 1,700 = 10,940)` €10,940 income tax.
 
-**Peter (an employee), earns €8,000, how much tax should he pay?**
+**Peter (an employee), earns €8,000, how much tax should he pay? [Hover for Answer](## "€0, there is no such thing as negative tax")**
 
 ### PRSI
 
@@ -99,7 +99,7 @@ Mary  €50,000   €12,940
 
 
 0. Create a C++ console project called "Lab1-IncomeTax"
-1. Write a C++ program that asks the user for their income and then calculate and displays their tax-bill.
+1. Write a C++ program that asks the user for their income and then calculate and displays their tax-bill. (assume all users are employees)
 2. Check your program with the example incomes from Peter, John, Alice and Mary. Does the program  give the correct answers?
 3. *Refactor* the program so that the income tax is calculated in a separate function.
 4. You should probably check your program again with the example incomes to make sure the program still works
