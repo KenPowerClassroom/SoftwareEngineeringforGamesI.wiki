@@ -87,10 +87,10 @@ PRSI = 25,000 * 4% = 1000
 Tax bill = Income tax + PRSI = 3300 + 1000 = 4300
 ```
 
-in summary, the tax bills for our example workers are
+in summary, the total_tax (income_tax + PRSI) bills for our example workers are
 
 ```
-      Income    Tax-bill
+      Income    Total_Tax
 Peter  €8,000        €0
 John  €10,000      €300
 Alice €25,000    €4,300
