@@ -114,7 +114,7 @@ When finished, submit your code. Follow these instructions **carefully**:
 1. Go to [this assignment](https://blackboard.itcarlow.ie/webapps/assignment/uploadAssignment?content_id=_925999_1&course_id=_27347_1&group_id=&mode=cpview).
 2. Ignore the "Create Submission" and "Add Comments" buttons.
 3. click "Upload files", then "Browse Local Files"
-4. Navigate to your project and select "Lab1-IncomeTax.cpp"
+4. Navigate to your project and select **"Lab1-IncomeTax.cpp"**
 5. You submission screen should look like this:
 ![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/82dcaa2e-c3fe-49dd-acf6-46ba629f9b34)
 6. Press "Submit"
