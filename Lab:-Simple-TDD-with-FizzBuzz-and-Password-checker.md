@@ -12,7 +12,7 @@ you should create an assert to check that the function works correctly when you 
  _ASSERTE(fizzbuzz(1) == "1");
 ```
 
-2. Write an empty “fizzBuzz” function that return a empty string. Run the program, did the assert fail? Good, that means that your test works.
+2. Write an empty “fizzBuzz” function that return a empty string. Run the program, did the assert fail (Show error message)? Good, that means that your test works.
 
 3. Modify the function so the test(assert) passes ([hint](https://en.cppreference.com/w/cpp/string/basic_string/to_string)). 
 
