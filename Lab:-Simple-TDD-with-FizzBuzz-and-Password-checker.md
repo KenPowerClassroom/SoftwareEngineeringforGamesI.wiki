@@ -1,4 +1,4 @@
-# Part 1 – FizzBuzz
+# FizzBuzz
 
 FizzBuzz is one of the most famous coding exercises for beginners. It is a simple exercise but an excellent one to start learning the TDD flow with.
 
