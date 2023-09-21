@@ -54,7 +54,7 @@ Add the following asserts to test for this behaviour. Then check that the tests 
 
 7. Modify the function so the new tests pass.
 
-8. Add your code file (FizzBuzz.cpp *only*) to corresponding Blackboard labwork assignment. 
+8. Add your code file (FizzBuzz.cpp **only one .cpp file to be submitted**) to corresponding Blackboard labwork assignment. 
 
 
 ***
