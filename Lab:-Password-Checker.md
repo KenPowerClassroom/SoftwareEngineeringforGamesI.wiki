@@ -1,4 +1,4 @@
-# Part 2: Password Checker
+# Password Checker
 
 Create a function that can be used as a validator for the password field of a user registration form. The validation function takes a string as an input and returns a validation result. The validation result should contain a string indicating if the password is valid or not. An empty string is returned for valid passwords.
 
