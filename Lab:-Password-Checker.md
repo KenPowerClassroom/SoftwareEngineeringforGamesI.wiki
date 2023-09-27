@@ -30,9 +30,11 @@ TEST(checkPassword, AtLeast8Chars) {
 
 2. Open TestExplorer, run the tests. Make them pass.
 
-2. The password must contain at least 2 numbers. If it is not met, then the following error message should be returned: _“The password must contain at least 2 numbers”_. Write a test for this case, run the test, then make it pass. 
+3. Add an extra `EXPECT_EQ` inside the test to check if 7 characters also return the error message.
 
 3. The validation function should handle multiple validation errors. i.e. if the password is less than 8 characters and contains less than 2 numbers
+
+2. The password must contain at least 2 numbers. If it is not met, then the following error message should be returned: _“The password must contain at least 2 numbers”_. Write a test for this case, run the test, then make it pass.
 
 For example, “passwd” should have an error message:_ “Password must be at least 8 characters\nThe password must contain at least 2 numbers”_ . Write a test for this case, run the test, then make it pass. 
 
