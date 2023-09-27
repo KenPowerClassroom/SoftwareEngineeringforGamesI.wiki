@@ -4,7 +4,7 @@ FizzBuzz is one of the most famous coding exercises for beginners. It is a simpl
 
 Requirements
 
-1. Create a console c++ "Hello World!" app called "FizzBuzz".
+1. Create a console c++ "Hello World!" app called "FizzBuzz". All your code (main(), asserts and fizzbuzz function) should placed be in one file.
 1. We are going to write a function “fizzBuzz” function that accepts a number as input and returns it as a string. But before writing the function
 you should create an assert to check that the function works correctly when you finish. So put the following check as the first line in your `main()`
 
@@ -54,4 +54,10 @@ Add the following asserts to test for this behaviour. Then check that the tests 
 
 7. Modify the function so the new tests pass.
 
-8. Add your code file (FizzBuzz.cpp **only one .cpp file to be submitted**) to corresponding Blackboard labwork assignment. 
+## When finished, submit your code. Follow these instructions carefully:
+
+1. Go to Lab Submissions in Blackboard, find the corresponding assignment
+2. Ignore the "Create Submission" and "Add Comments" buttons.
+3. Click "Upload files", then "Browse Local Files"
+4. Navigate to your project and select "Lab1-IncomeTax.cpp"
+5. Add your code file (FizzBuzz.cpp **only one .cpp file to be submitted**) to corresponding Blackboard lab assignment. 
