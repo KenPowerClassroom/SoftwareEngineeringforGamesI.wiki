@@ -59,5 +59,5 @@ Add the following asserts to test for this behaviour. Then check that the tests 
 1. Go to Lab Submissions in Blackboard, find the corresponding assignment
 2. Ignore the "Create Submission" and "Add Comments" buttons.
 3. Click "Upload files", then "Browse Local Files"
-4. Navigate to your project and select "Lab1-IncomeTax.cpp"
-5. Add your code file (FizzBuzz.cpp **only one .cpp file to be submitted**) to corresponding Blackboard lab assignment. 
+4. Navigate to your project and select "FizzBuzz.cpp"
+5. Add your code file (**only one .cpp file to be submitted**) to corresponding Blackboard lab assignment. 
