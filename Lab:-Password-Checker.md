@@ -36,7 +36,11 @@ TEST(checkPassword, AtLeast8Chars) {
 
 2. The password must contain at least 2 numbers. If it is not met, then the following error message should be returned: _“The password must contain at least 2 numbers”_. Write a test for this case, run the test, then make it pass.
 
-For example, “passwd” should have an error message:_ “Password must be at least 8 characters\nThe password must contain at least 2 numbers”_ . Write a test for this case, run the test, then make it pass. 
+For example, “passwd” should have an error message (it has less than 8 chars AND doesn't contain 2 digits):
+```
+“Password must be at least 8 characters\nThe password must contain at least 2 numbers”
+```
+ . Write a test for this case, run the test, then make it pass. 
 
 Good, but does the first test pass now? How can we make the first test pass **Without changing the validation function**
 
