@@ -8,9 +8,9 @@ Create a function that can be used as a validator for the password field of a us
 
 Requirements
 
-1. In Visual Studio create a C++GoogleTest app  called "PasswordTest".
+1. In Visual Studio create a **C++GoogleTest** app  called "PasswordTest".
 
-2. In the file test.cpp, create a function called `checkPassword`, that takes a string as an argument and returns a string.
+2. In the file `test.cpp`, create a function called `checkPassword`, that takes a string as an argument and returns a string.
 
 1. Write a test to check that a password is at least 8 characters long. If it is not met, then the following error message should be returned: _“Password must be at least 8 characters”_. You code should now look like below:
 
@@ -44,4 +44,4 @@ For example, “passwd” should have an error message:_ “Password must be at 
 
 6. Write a test to check that a password that follows all the rules above, will return an empty string
 
-8. Upload your code file to corresponding Blackboard Labwork assignment. 
+8. Upload your `test.cpp` file to corresponding Blackboard Labwork assignment. 
