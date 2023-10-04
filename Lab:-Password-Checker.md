@@ -38,7 +38,7 @@ TEST(checkPassword, AtLeast8Chars) {
 
 For example, “passwd” should have an error message:_ “Password must be at least 8 characters\nThe password must contain at least 2 numbers”_ . Write a test for this case, run the test, then make it pass. 
 
-Good, but does the first test pass now? How can we make the first test pass **Without changing the validation function""
+Good, but does the first test pass now? How can we make the first test pass **Without changing the validation function**
 
 4. The password must contain at least one capital letter. If it is not met, then the following error message should be returned: _“password must contain at least one capital letter”_ Write a test for this case, run the test, then make it pass. 
   
