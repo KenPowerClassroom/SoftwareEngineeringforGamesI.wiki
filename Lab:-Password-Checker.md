@@ -8,7 +8,7 @@ Create a function that can be used as a validator for the password field of a us
 
 Requirements
 
-1. In Visual Studio create a **C++GoogleTest** app  called "PasswordTest".
+1. In Visual Studio create a **C++GoogleTest** app  called "PasswordTest" (Not on OneDrive, VS can't build projects on OneDrive).
 
 2. In the file `test.cpp`, create a function called `checkPassword`, that takes a string as an argument and returns a string.
 
