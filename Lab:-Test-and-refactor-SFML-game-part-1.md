@@ -22,7 +22,9 @@ Put in comments on lines which you think you understand. Also focus on loops, ca
 
 # Initial Refactoring
 
-Begin to refactor the code to make it more readable. (commit the code after each refactoring, **prefix each refactor commit message with “refactor:” and then the description of the refactor)** 
+Begin to refactor the code to make it more readable. (commit the code after each refactoring, **prefix each refactor commit message with “refactor:” and then a description of the refactor)** 
+
+Do at least 5 different types of refactoring
 
 ## Suggested refactoring's:
 
@@ -34,3 +36,17 @@ Begin to refactor the code to make it more readable. (commit the code after each
 - Any other sensible refactoring's (even if you don't know name of the refactor)
 
 **Important: extract at least one (non-trivial) function or class which will be testable**  <==========
+
+# Submission
+
+At the end of this process you should have several commits, each commit should contain **exactly** one refactoring. 
+
+
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/7ae34084-73f1-4f2f-a836-1af7689c8522)
+
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/d0add1b8-181b-413a-a023-9a8f5cce4389)
+
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/c1c12d75-cd7c-47cf-932e-602f9c6cd22a)
+
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/c87da335-15f8-4def-8c8f-6f33ebf0917c)
+
