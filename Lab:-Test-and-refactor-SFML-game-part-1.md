@@ -4,11 +4,23 @@ Get your starter code here: https://classroom.github.com/a/IB_oP7Rw
 
 In the repository there are 16 classic arcade games. Play some of the games. Look at the source code for some of the games. Choose one game to work on for this assignment. I recommend choosing one of Tetris, Minesweeper, Arkanoid, Racing, or Bejewelled. You can choose some other game, but it might be too simple or too complex for this assignment. You cannot choose Xonix as that is used as an example for refactoring and tests.   
 
-# Initial Refactoring
+# Understanding the code
 
-Read the code for you game, you will probably not understand most the code straight away, that is OK and expected. You will need to read the code a few times. You will begin to understand what various lines of code do.
+Understanding an unfamiliar codebase can be a daunting challenge. The code in these games has been specially chooses to be mostly understandable for students of your level. But it will ae a bit of work and time understand it enough to start adding features.
 
+## Start reading the code
+
+Read the code for you game, you will probably not understand most the code straight away, that is OK and expected. You will need to read the code a few times. You will begin to understand what various lines of code do. 
+
+Spend time reading through the code. Start with the main game loop or entry point of the application and follow the flow of the game's execution. Take notes on how different parts of the game are structured. What are the 3 or 4 "big" tasks that are done in the game loop? 
+
+## Run the Code:
+Run the code in a debug mode. Use breakpoints, and step through the code to see how it flows. This will also help you understand the logic and when and why certain pieces of code are executed. 
+
+## Add some comments
 Put in comments on lines which you think you understand. Also focus on loops, can you understand what each loop is doing, why it is there, even if you don't understand exactly how it works?
+
+# Initial Refactoring
 
 Begin to refactor the code to make it more readable. (commit the code after each refactoring, **prefix each refactor commit message with “refactor:” and then the description of the refactor)** 
 
