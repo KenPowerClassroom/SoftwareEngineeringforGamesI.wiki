@@ -1,4 +1,4 @@
-# Goto the repo
+# Goto the repo home page - find the "commits" button
 
 ![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/7ae34084-73f1-4f2f-a836-1af7689c8522)
 
