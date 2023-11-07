@@ -18,7 +18,7 @@ Spend time reading through the code. Start with the main game loop or entry poin
 Run the code in a debug mode. Use breakpoints, and step through the code to see how it flows. This will also help you understand the logic and when and why certain pieces of code are executed. 
 
 ## Add some comments
-Put in comments on lines which you think you understand. Also focus on loops, can you understand what each loop is doing, why it is there, even if you don't understand exactly how it works?
+Put in comments on lines which you think you understand. Also focus on loops, can you understand what each loop is doing, why it is there, even if you don't understand exactly how it works? Also focus on `if` statements, can you explain what decision is being made here. 
 
 # Initial Refactoring
 
