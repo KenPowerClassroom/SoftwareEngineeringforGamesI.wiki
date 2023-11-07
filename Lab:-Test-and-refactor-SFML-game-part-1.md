@@ -33,11 +33,13 @@ Do at least 5 different types of refactoring
 - Add explanatory variables
 - Extract related code into functions e.g. Drawing, updating, user input, setup. Make sure the code still works after each change. This will require manual testing as we have no automated test yet.
 - Encapsulate the data and behaviour for each game entity (ball, piece, alien, whatever), into it’s own class. Important: each of these new classes should NOT contain any SFML dependencies if possible
+- Remove Control Flag (In place of that variable, consider using – break, continue, or return)
+- Data Clump (2 or more pieces of data that are always close together, put in to struct)
 - Any other sensible refactoring's (even if you don't know name of the refactor)
 
 **Important: extract at least one (non-trivial) function or class which will be testable**  <==========
 
-# Submission - Slightly complex process, so read carefully and compare your images to the screenshot at the end
+# Submission - Slightly complex process, so read carefully and compare your submission to the screenshot at the end
 
 At the end of this process you should have several commits, each commit should contain **exactly** one refactoring. Grab a link to each of the
 commits you want to submit for this assignment and paste them into the "Create Submission" section for this assignment. When you paste the link it should automatically appear as below (note I have highlighted the commit message). Double check that your submission looks like mine (the only difference will be commit message, repo name and commit-id).  
