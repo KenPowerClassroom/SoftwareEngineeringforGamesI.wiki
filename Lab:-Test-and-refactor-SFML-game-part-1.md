@@ -39,7 +39,8 @@ Do at least 5 different types of refactoring
 
 # Submission - Slightly complex process, so read carefully and compare your images to the screenshot at the end
 
-At the end of this process you should have several commits, each commit should contain **exactly** one refactoring.
+At the end of this process you should have several commits, each commit should contain **exactly** one refactoring. Grab a link to each of the
+commits you want to submit for this assignment and paste them into the "Create Submission" section for this assignment. When you paste the link it should automatically appear as below (note I have highlighted the commit message). Double check that your submission looks like mine (the only difference will be commit message, repo name and commit-id).  
 
 ![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/bb95cc32-6f9b-457f-9266-66936caac26b) 
 
