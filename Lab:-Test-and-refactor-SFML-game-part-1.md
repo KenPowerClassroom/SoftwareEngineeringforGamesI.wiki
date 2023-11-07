@@ -2,11 +2,13 @@ Get your starter code here: https://classroom.github.com/a/IB_oP7Rw
 
 # Choose a game to refactor & test
 
-In the repository there are 16 classic arcade games. Play some of the games. Look at the source code for some of the games. Choose one game to work on for this assignment. I recommend choosing one of Tetris, Minesweeper, Arkanoid, Racing, or Bejewelled. You can choose some other game, but it might be too simple or too complex for this assignment. You cannot choose Xonix as that is used as an example for refactoring and tests.   
+In the repository there are 16 classic arcade games. Play some of the games. Look at the source code for some of the games. Choose one game to work on for this assignment. I recommend choosing one of Tetris, Minesweeper, Arkanoid, Racing, or Bejewelled. You can choose some other game, but it might be too simple or too complex for this assignment. You cannot choose Xonix as that is used as an example for refactoring and tests. 
+
+During this part of the assignment, only modify the file containing the game code you are working on, and don't delete any other files in the project.  
 
 # Understanding the code
 
-Understanding an unfamiliar codebase can be a daunting challenge. The code in these games has been specially chooses to be mostly understandable for students of your level. But it will ae a bit of work and time understand it enough to start adding features.
+Understanding an unfamiliar codebase can be a daunting challenge. The code in these games has been specially chosen to be mostly understandable for students of your level. But it will take a bit of work and time understand it enough to start adding features.
 
 ## Start reading the code
 
@@ -24,17 +26,18 @@ Put in comments on lines which you think you understand. Also focus on loops, ca
 
 Begin to refactor the code to make it more readable. (commit the code after each refactoring, **prefix each refactor commit message with “refactor:” and then a description of the refactor)** 
 
-Do at least 5 different types of refactoring
+Do at least 5 different types of refactoring. After each refactoring, run the game to make sure it still works and that its' behaviour is unchanged.
 
 ## Suggested refactoring's:
 
-- Rename variables
+- Rename variables and or functions with descriptive names
 - Remove magic numbers (literals)
 - Add explanatory variables
-- Extract related code into functions e.g. Drawing, updating, user input, setup. Make sure the code still works after each change. This will require manual testing as we have no automated test yet.
-- Encapsulate the data and behaviour for each game entity (ball, piece, alien, whatever), into it’s own class. Important: each of these new classes should NOT contain any SFML dependencies if possible
-- Remove Control Flag (In place of that variable, consider using – break, continue, or return)
-- Data Clump (2 or more pieces of data that are always close together, put in to struct)
+- Extract related code into a function e.g. Drawing, updating, user input, setup. Make sure the code still works after each change. This will require manual testing as we have no automated test yet.
+- Encapsulate the data and behaviour for a game entity (ball, board, alien, whatever...), into it’s own class. Important: each of these new classes should NOT contain any SFML dependencies if possible (except for functions responsible input/drawing/rendering)
+- Remove Control Flag (In place of that variable, consider using: break, continue, or return)
+- Data Clump (2 or more pieces of data that are always close together, put in to a struct or class)
+- Duplicate code - Two code fragments look almost identical
 - Any other sensible refactoring's (even if you don't know name of the refactor)
 
 **Important: extract at least one (non-trivial) function or class which will be testable**  <==========
