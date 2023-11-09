@@ -143,26 +143,28 @@ int health;
 
 void takePotion(int potionStrength) {
     health += potionStrength;
-    if (health > 100)
+    if (health > 100) // check if health is valid value
     {
         health = 100;
     }
 }
 
+void fall(){
+    health -= 5; // is there a bug (or two) here
+}
+
+
 void takeDamage(int damage) {
     health -= damage;
-    if (health < 0)
+    if (health < 0) // check if health is valid value
     {
         health = 0;
     }
 
-    if(health <25)
-        player.speed = SLOW;
+    if(health <25) //too much damage makes her slower
+        player.speed = SLOW; //where is the bug here?
 }
 
-void fall(){
-    health -= 5;
-}
 ```
 
 ## Data Clumps
