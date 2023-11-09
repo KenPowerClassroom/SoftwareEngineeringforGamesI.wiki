@@ -24,6 +24,8 @@ void updateEnemy(Enemy& enemy) {
 }
 ```
 
+deduplicate version [here](https://gist.github.com/kenpower/4e7e47cf56451a8beac661e9454d9ba1)
+
 ## Long Method
 A method that is too long is hard to understand and maintain. It often contains many lines of code with different levels of abstraction and sometimes with embedded comments to explain the logic. Breaking the method into smaller methods, each doing a single part of the task, can make the code cleaner and more reusable.
 
@@ -74,6 +76,8 @@ void createCharacter(std::string name, std::string type, int health, int mana, i
 }
 ```
 
+[refactored version](https://gist.github.com/kenpower/aa4aa3d2f0bdc0fcf36cbff5f9af48ac)
+
 ## Feature Envy
 This smell arises when a method accesses the data of another object more than its own data. It might be a sign that the method belongs in a different class. Moving the method to the class where it fits best can often resolve this issue.
 
@@ -100,6 +104,8 @@ public:
 };
 ```
 
+[refactor feature envy](https://gist.github.com/kenpower/d57a711f7a0a4b39e57b1a4724723c1a)
+
 ## Inappropriate Intimacy
 
 When classes are too closely tied to the internal workings of other classes, it creates a high degree of coupling, which makes the system harder to maintain and evolve. Reducing the coupling through proper encapsulation and delegation can alleviate this smell.
@@ -123,6 +129,8 @@ public:
     }
 };
 ```
+
+[refactored version](https://gist.github.com/kenpower/77e254dc4e7e517429485d8c50e6ba48)
 
 ## Primitive Obsession
 
@@ -166,3 +174,56 @@ private:
 This smell is evident when a single change affects many classes in small ways. It can make it difficult to predict the impact of changes and increases the risk of bugs. Consolidating the changes into fewer classes, or reorganizing the responsibilities of classes, can help mitigate this problem.
 
 These code smells often indicate areas of the code that could benefit from refactoring. The goal of addressing these smells is to improve the codebase so that it's easier to understand, maintain, and extend.
+
+```
+// Player.h
+class Player {
+public:
+    // ...
+    void savePlayerData(std::ofstream& out) {
+        out << playerName << std::endl;
+        out << playerLevel << std::endl;
+        // Save other player-specific details
+    }
+
+private:
+    std::string playerName;
+    int playerLevel;
+    // Other player-specific details
+};
+
+// Enemy.h
+class Enemy {
+public:
+    // ...
+    void saveEnemyData(std::ofstream& out) {
+        out << enemyType << std::endl;
+        out << healthPoints << std::endl;
+        // Save other enemy-specific details
+    }
+
+private:
+    std::string enemyType;
+    int healthPoints;
+    // Other enemy-specific details
+};
+
+// Item.h
+class Item {
+public:
+    // ...
+    void saveItemData(std::ofstream& out) {
+        out << itemName << std::endl;
+        out << quantity << std::endl;
+        // Save other item-specific details
+    }
+
+private:
+    std::string itemName;
+    int quantity;
+    // Other item-specific details
+};
+
+// Now, if we decide to add a timestamp for the save data, we have to modify the save method for every class.
+
+```
