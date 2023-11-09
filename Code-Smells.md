@@ -138,13 +138,31 @@ Using primitives instead of small objects for simple tasks can lead to code that
 
 ```
 // Code smell: Primitive obsession
-class Player {
-public:
-    void setPosition(int x, int y); // x and y could be part of a 'Position' class
-    // ... other members and methods
-private:
-    int posX, posY; // These could be part of a 'Position' class
-};
+int health;
+
+
+void takePotion(int potionStrength) {
+    health += potionStrength;
+    if (health > 100)
+    {
+        health = 100;
+    }
+}
+
+void takeDamage(int damage) {
+    health -= damage;
+    if (health < 0)
+    {
+        health = 0;
+    }
+
+    if(health <25)
+        player.speed = SLOW;
+}
+
+void fall(){
+    health -= 5;
+}
 ```
 
 ## Data Clumps
@@ -165,6 +183,8 @@ private:
     int width, height; // Size could be its own class
     int velocityX, velocityY; // Velocity could be a Vector class
 };
+
+[Encapsulate primitive](https://gist.github.com/kenpower/c62d54bce83f611b31d88b20d2818575)
 
 // Refactoring would involve creating classes like Position, Size, and Velocity.
 ```
