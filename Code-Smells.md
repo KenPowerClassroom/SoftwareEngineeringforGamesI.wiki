@@ -230,3 +230,5 @@ private:
 // Now, if we decide to add a timestamp for the save data, we have to modify the save method for every class.
 
 ```
+
+Refactor [here](https://gist.github.com/kenpower/e3853c0b8d4b2d2b7b04d45bcd709bc8)
