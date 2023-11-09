@@ -173,6 +173,9 @@ private:
 
 This smell is evident when a single change affects many classes in small ways. It can make it difficult to predict the impact of changes and increases the risk of bugs. Consolidating the changes into fewer classes, or reorganizing the responsibilities of classes, can help mitigate this problem.
 
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/281723e5-92f0-46c2-ac97-f07cf22b3574)
+
+
 These code smells often indicate areas of the code that could benefit from refactoring. The goal of addressing these smells is to improve the codebase so that it's easier to understand, maintain, and extend.
 
 ```
