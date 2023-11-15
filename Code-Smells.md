@@ -95,10 +95,10 @@ private:
 
 class EnemyAI {
 public:
-    void moveToPlayer(Player& player) {
+    void attractPlayer(Player& player) {
         int playerX = player.getX(); // Envy of Player's position data
         int playerY = player.getY();
-        // Logic to move towards the player
+        // Logic to move the player towards me
     }
     // ... other members and methods
 };
