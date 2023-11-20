@@ -1,0 +1,36 @@
+#  Integrating Google Test and Individual Unit Testing in Your Game Project
+
+## Objective: Individually integrate a Google Test project into your existing game solution and develop unit tests to ensure the robustness of key game functionalities.
+
+# Instructions:
+
+1. Google Test Integration:
+
+Add a Google Test project to your existing game solution.
+
+2. choose a non-trivial class or function from Part 1 of your game project that plays a critical role in the game's functionality. This could be a class related to game mechanics, physics, or any key aspect of your game.
+
+3. Writing Unit Tests:
+
+Develop at least 4 different unit tests for your selected class or function. Focus on tests that validate crucial and complex behaviors of your game.
+Ensure that each test is well-documented (clear test names), clearly specifying the aspect of the function or class being tested.
+
+4. Suggested Unit Tests:
+
+Your choice of tests will depend on your game's specifics. Consider these suggestions:
+a. Collision Detection Test: Confirm accurate detection of collisions between game entities under different conditions.
+b. Entity Visibility Test: Test that an entity correctly becomes invisible or is removed from the game under specific conditions (e.g., 'death' or destruction).
+c. Physics Behavior Test: Assess whether a ball or similar object correctly bounces upon hitting other objects, considering angles and physics properties.
+d. Projectile Test: Verify that a bullet or any other projectile is visible and behaves as expected when fired.
+Submission Requirements:
+
+Submit 2 files to blackboard
+* test.cpp - the file containing your 4 google unit tests
+* [subject under test].hpp the file containing the function or class being tested
+
+
+Relevance and complexity of the selected class or function for unit testing.
+Correctness and thoroughness of the unit tests.
+Clarity in the test naming.
+
+Deadline midnight Friday 1st Dec
