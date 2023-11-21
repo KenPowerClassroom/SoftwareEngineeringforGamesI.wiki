@@ -18,10 +18,15 @@ Ensure that each test is well-documented (clear test names), clearly specifying 
 4. Suggested Unit Tests:
 
 Your choice of tests will depend on your game's specifics. Consider these suggestions:
+
 a. Collision Detection Test: Confirm accurate detection of collisions between game entities under different conditions.
+
 b. Entity Visibility Test: Test that an entity correctly becomes invisible or is removed from the game under specific conditions (e.g., 'death' or destruction).
+
 c. Physics Behavior Test: Assess whether a ball or similar object correctly bounces upon hitting other objects, considering angles and physics properties.
+
 d. Projectile Test: Verify that a bullet or any other projectile is visible and behaves as expected when fired.
+
 Submission Requirements:
 
 Submit 2 files to blackboard
