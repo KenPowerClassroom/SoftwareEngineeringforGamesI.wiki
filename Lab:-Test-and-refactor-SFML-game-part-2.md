@@ -8,7 +8,7 @@
 
 Add a Google Test project to your existing game solution.
 
-## choose a non-trivial class or function from Part 1 of your game project that plays a critical role in the game's functionality. This could be a class related to game mechanics, physics, or any key aspect of your game.
+Choose a non-trivial class or function from Part 1 of your game project that plays a critical role in the game's functionality. This could be a class related to game mechanics, physics, or any key aspect of your game.
 
 ## Writing Unit Tests:
 
