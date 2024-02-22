@@ -1,0 +1,24 @@
+# Sequence Diagram
+
+UML (Unified Modeling Language) **sequence diagrams** are a type of interaction diagram that shows how processes operate with one another and in what order. They are a key tool in software development and system modeling, providing a graphical representation of objects interacting over time. 
+
+## Basics of UML Sequence Diagrams
+* Participants: These are the entities (often objects or components) that interact in the sequence. They are represented by boxes at the top and bottom of the diagram (John and Alice are participants).
+* Lifelines: Represented by lines between each participant's boxes. They denote the presence of the participant over time.
+* Messages: Arrows between lifelines show the communication between participants. The direction of the arrow indicates the direction of the message flow, from sender to receiver (typically these are method or function calls).
+* Activation Bars: Rectangular boxes on a lifeline represent the time period an object is performing an action.
+* Return Messages: Dashed arrows that typically follow a solid message arrow, indicating the response from the receiver back to the sender.
+
+```mermaid
+sequenceDiagram
+
+    Alice->>+John: Hello John, how are you?
+    John-->>-Alice: Great!
+```
+
+## How to Read a Sequence Diagram
+
+* Start from the Top: The top of the diagram shows the participants involved in the process.
+* Follow the Messages: Read from left to right and top to bottom. The vertical positioning of messages indicates the sequence; messages at the top occur before those at the bottom.
+* Understand the Interactions: Each arrow represents a message or a call from one participant to another. The type of arrow and its direction indicate the nature of the interaction.
+* Look for Loops and Conditions: Some diagrams might have control structures like loops (for repetitive actions) and conditions (if-then-else scenarios), usually annotated next to the relevant message or group of messages.
