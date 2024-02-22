@@ -22,3 +22,38 @@ sequenceDiagram
 * Follow the Messages: Read from left to right and top to bottom. The vertical positioning of messages indicates the sequence; messages at the top occur before those at the bottom.
 * Understand the Interactions: Each arrow represents a message or a call from one participant to another. The type of arrow and its direction indicate the nature of the interaction.
 * Look for Loops and Conditions: Some diagrams might have control structures like loops (for repetitive actions) and conditions (if-then-else scenarios), usually annotated next to the relevant message or group of messages.
+
+```mermaid
+sequenceDiagram
+    participant m as main()
+    actor u as user
+    participant p as Player
+    participant k as Keyboard
+    participant c as Coin
+    participant w as Window
+    
+    loop game loop
+    
+        u->>k: press up key
+            m->>+m: processInput()
+            activate m
+            m->>+k: is arrow key pressed
+            k-->>-m: yes
+            alt player moves
+                m->>p: move(0, +1)
+            end
+            deactivate m
+        activate m
+        m->>+m: checkCollisions()
+        alt player collides with coin
+        m->>p: addScore()
+        m--xc: delete()
+        end
+        deactivate m
+
+        m->>w: draw player
+        m->>w: draw coins
+
+    end
+    
+```
