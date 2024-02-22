@@ -60,13 +60,16 @@ sequenceDiagram
 
 ## Creation and destruction
 
-Dynamic creation and destruction can also be shown:
+Dynamic creation and destruction can also be shown (script broken until github migrates to 10.5.*):
 
 ```mermaid
 sequenceDiagram
     participant A
     create participant B
     A->>B: new
+    A->>B: doSomething()
+    destroy B
+    A-xB: delete
 
 ```
 ![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/130b7f99-8930-4b62-90c3-c34b2bc629a8)
