@@ -57,3 +57,17 @@ sequenceDiagram
     end
     
 ```
+
+## Creation and destruction
+
+Dynamic creation and destruction can also be shown:
+
+```mermaid
+sequenceDiagram
+    participant A
+    create participant B
+    A->>B: new
+
+```
+![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/130b7f99-8930-4b62-90c3-c34b2bc629a8)
+
