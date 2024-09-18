@@ -117,7 +117,7 @@ int totalTax(int income){
 }
 void main(){
     // check that it calculates Peter's tax correctly
-    _ASSERTE(0, totalTax(8000));
+    _ASSERTE(0 == totalTax(8000));
     ... other checks for more complicated situations
 
     ... rest of the code
