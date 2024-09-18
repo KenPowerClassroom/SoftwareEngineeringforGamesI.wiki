@@ -112,9 +112,12 @@ Mary  €50,000   €12,940
 7. Write assertions in your program to automatically check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
 
 ```
+int totalTax(int income){
+    return incomeTax(income) + PRSI(income);
+}
 void main(){
     // check that it calculates Peter's tax correctly
-    _ASSERTE(0, incomeTax(8000));
+    _ASSERTE(0, totalTax(8000));
     ... other checks for more complicated situations
 
     ... rest of the code
