@@ -110,7 +110,8 @@ Mary  €50,000   €12,940
 
 * Is there any way to automate the checks, so we don't have to manually type in all the examples every time we make a change to the code?
 7. Write assertions in your program to automatically check that it correctly calculates the tax bill for  Peter, John, Alice and Mary.
-`
+
+```
 void main(){
     // check that it calculates Peter's tax correctly
     _ASSERTE(0, incomeTax(8000));
@@ -120,7 +121,7 @@ void main(){
 };
 
 
-`
+```
 
 When finished, submit your code. Follow these instructions **carefully**:
 
