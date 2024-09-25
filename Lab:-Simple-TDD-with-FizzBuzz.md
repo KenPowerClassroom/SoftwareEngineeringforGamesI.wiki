@@ -2,6 +2,8 @@
 
 FizzBuzz is one of the most famous coding exercises for beginners. It is a simple exercise but an excellent one to start learning the TDD flow with.
 
+FizzBuzz is a popular programming task where numbers from 1 to 100 are printed. For multiples of 3, "Fizz" is printed instead of the number, and for multiples of 5, "Buzz". For numbers divisible by both 3 and 5, "FizzBuzz" is printed. It's used to teach basic logic and loops.
+
 Requirements
 
 1. Create a console c++ "Hello World!" app called "FizzBuzz". All your code (main(), asserts and fizzbuzz function) should placed be in one file.
