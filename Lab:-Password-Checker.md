@@ -12,7 +12,7 @@ Requirements
 
 2. In the file `test.cpp`, create a function called `checkPassword`, that takes a string as an argument and returns a string.
 
-1. Write a test to check that a password is at least 8 characters long. If it is not met, then the following error message should be returned: _“Password must be at least 8 characters”_. You code should now look like below:
+1. Write a test to check that a password is at least 8 characters long. If it is not met, then the error message returned should include the text: _“Password must be at least 8 characters”_. You code should now look like below:
 
 ```
 #include "pch.h"
@@ -30,11 +30,11 @@ TEST(checkPassword, AtLeast8Chars) {
 
 2. Open TestExplorer, run the tests. Make them pass.
 
-3. Add an extra `EXPECT_EQ` inside the test to check if 8 characters also return the error message (is should return empty string "").
+3. Add a new test to check if 8 characters also include the error message ( 8+ chars is good, nor error it should return empty string "").
 
-3. The validation function should handle multiple validation errors. i.e. if the password is less than 8 characters and contains less than 2 numbers
+3. The validation function should handle multiple different kinds of validation errors. i.e. if the password is less than 8 characters and contains less than 2 numbers
 
-2. The password must contain at least 2 numbers. If it is not met, then the following error message should be returned: _“The password must contain at least 2 numbers”_. Write a test for this case, run the test, then make it pass.
+2. The password must contain at least 2 numbers. If it is not met, then the error message should include: _“The password must contain at least 2 numbers”_. Write a test for this case, run the test, then make it pass.
 
 For example, “passwd” should have an error message (it has less than 8 chars AND doesn't contain 2 digits):
 ```
@@ -44,9 +44,9 @@ For example, “passwd” should have an error message (it has less than 8 chars
 
 Good, but does the first test pass now? How can we make the first test pass **Without changing the validation function**
 
-4. The password must contain at least one capital letter. If it is not met, then the following error message should be returned: _“password must contain at least one capital letter”_ Write a test for this case, run the test, then make it pass. 
+4. The password must contain at least one capital letter. If it is not met, then the error message should include: _“password must contain at least one capital letter”_ Write a test for this case, run the test, then make it pass. 
   
-5. The password must contain at least one special character one of: +_-*&^%$€!". If it is not met, then the following error message should be returned: _“password must contain at least one special character(+_-*&^%$€!")”_
+5. The password must contain at least one special character one of: +_-*&^%$€!". If it is not met, then the error message should include: _“password must contain at least one special character(+_-*&^%$€!")”_
 
 6. Write a test to check that a password that follows all the rules above, will return an empty string
 
