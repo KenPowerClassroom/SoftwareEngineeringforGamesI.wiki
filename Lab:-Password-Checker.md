@@ -38,7 +38,7 @@ Create a password validator function and test it using **GoogleTest** in C++. Th
    Open the Test Explorer in Visual Studio.
    Run the test and observe that it fails (since the function always returns an empty string). This is expected.
 
-## Part 3: Implement and Pass the First Test
+### Part 3: Implement and Pass the First Test
 
 1. Modify checkPassword to pass the first test:
 
@@ -80,7 +80,9 @@ Write a new test to check this validation, and run the test.
 ```cpp
 Copy code
 TEST(checkPassword, AtLeast2Numbers) {
-    EXPECT_EQ("The password must contain at least 2 numbers", checkPassword("password"));
+    EXPECT_EQ("The password must contain at least 2 digit", checkPassword("password"));
+    EXPECT_EQ("", checkPassword("pa55word"));
+
 }
 ```
 
