@@ -1,53 +1,167 @@
-# Password Checker
+# Password Checker Lab Instructions
 
-Create a function that can be used as a validator for the password field of a user registration form. The validation function takes a string as an input and returns a validation result. The validation result should contain a string indicating if the password is valid or not. An empty string is returned for valid passwords.
-
-**Very important. Before adding any new code to check a password, you must *first write a google test* to check the behaviour of the code you will write**
-
+**Goal:**  
+Create a password validator function and test it using **GoogleTest** in C++. The function will check for multiple validation criteria. You will begin by writing tests, then implement code to pass those tests.
 
 
-Requirements
+## Steps
 
-1. In Visual Studio create a **C++GoogleTest** app  called "PasswordTest" (Not on OneDrive, VS can't build projects on OneDrive).
+### Part 1: Set Up Your Project
 
-2. In the file `test.cpp`, create a function called `checkPassword`, that takes a string as an argument and returns a string.
+1. **Create a C++ GoogleTest Project in Visual Studio**  
+   - Project Name: `PasswordTest`
+   - **Important**: Do not save the project on OneDrive. Visual Studio cannot build projects stored there.
+   - Ensure you have a basic understanding of GoogleTest by reviewing its documentation or examples from class.
 
-1. Write a test to check that a password is at least 8 characters long. If it is not met, then the error message returned should include the text: _“Password must be at least 8 characters”_. You code should now look like below:
 
-```
-#include "pch.h"
+### Part 2: Initial Setup and First Test
 
+2. **In the file `test.cpp`, write your password validation function:**  
+   - Name: `checkPassword`
+   - Input: A string (the password)
+   - Output: A string (the validation result, which is empty for a valid password)
+
+   ```cpp
+   #include "pch.h"
+   #include <string>
+
+   std::string checkPassword(std::string password) {
+       return "";
+   }
+
+   // Test if password has at least 8 characters
+   TEST(checkPassword, AtLeast8Chars) {
+       EXPECT_EQ("Password must be at least 8 characters", checkPassword("pwd"));
+   }
+
+3. Run Your Test in Test Explorer
+   Open the Test Explorer in Visual Studio.
+   Run the test and observe that it fails (since the function always returns an empty string). This is expected.
+
+## Part 3: Implement and Pass the First Test
+
+1. Modify checkPassword to pass the first test:
+
+   Add logic to check if the password is at least 8 characters long.
+   Return the error message “Password must be at least 8 characters” if this condition is not met.
+```cpp
 std::string checkPassword(std::string password) {
-
-	return "";
-}
-
-//TEST(nameOfFunctionBeingTested, descriptionOfWhatIsBeingTested)
-TEST(checkPassword, AtLeast8Chars) {
-	EXPECT_EQ("Password must be at least 8 characters", checkPassword("pwd"));
+    if (password.length() < 8) {
+        return "Password must be at least 8 characters";
+    }
+    return "";
 }
 ```
 
-2. Open TestExplorer, run the tests. Make them pass.
+Re-run the test:
 
-3. Add a new test to check if 8 characters also include the error message ( 8+ chars is good, nor error it should return empty string "").
+Confirm that the test now passes.
 
-3. The validation function should handle multiple different kinds of validation errors. i.e. if the password is less than 8 characters and contains less than 2 numbers
+### Part 4: Add More Tests
 
-2. The password must contain at least 2 numbers. If it is not met, then the error message should include: _“The password must contain at least 2 numbers”_. Write a test for this case, run the test, then make it pass.
+Test for passwords that meet the 8-character requirement:
 
-For example, “passwd” should have an error message (it has less than 8 chars AND doesn't contain 2 digits):
+Write a test for a valid password (with at least 8 characters).
+The function should return an empty string.
+
+```cpp
+TEST(checkPassword, ValidLength) {
+    EXPECT_EQ("", checkPassword("password123"));
+}
 ```
-“Password must be at least 8 characters\nThe password must contain at least 2 numbers”
+
+### Part 5: Multiple Validation Errors
+
+Test for multiple validation conditions:
+
+Add a rule: The password must contain at least 2 digits.
+Write a new test to check this validation, and run the test.
+
+```cpp
+Copy code
+TEST(checkPassword, AtLeast2Numbers) {
+    EXPECT_EQ("The password must contain at least 2 numbers", checkPassword("password"));
+}
 ```
- . Write a test for this case, run the test, then make it pass. 
 
-Good, but does the first test pass now? How can we make the first test pass **Without changing the validation function**
 
-4. The password must contain at least one capital letter. If it is not met, then the error message should include: _“password must contain at least one capital letter”_ Write a test for this case, run the test, then make it pass. 
-  
-5. The password must contain at least one special character one of: +_-*&^%$€!". If it is not met, then the error message should include: _“password must contain at least one special character(+_-*&^%$€!")”_
+Modify checkPassword to handle both errors:
 
-6. Write a test to check that a password that follows all the rules above, will return an empty string
+The Function should include all warnings in the return message.
+If the password is less than 8 characters _AND_contains fewer than 2 digits, return both warnings in a single string in the following format:
 
-8. Upload your `test.cpp` file to corresponding Blackboard Labwork assignment. 
+```
+Password must be at least 8 characters
+The password must contain at least 2 numbers
+```
+
+Write a test for this
+
+#### Warning! fix this before proceeding
+
+By now your first test might start failing again. Why? 
+
+Refactor the tests to handle multiple conditions. This is tricky, we want to be able to add new rules without changing the existing tests. EXPECT_EQ is not going to work anymore.
+
+
+Re-run all tests
+Ensure that the function passes the original and new tests before moving onto next test.
+
+
+### Part 6: Additional Rules
+
+Add more tests and validations:
+
+At least one capital letter:
+Error: “Password must contain at least one capital letter”
+**Write a test for this case**
+
+Write test and make it pass
+
+At least one special character from the list (+_-*&^%$€!"):
+Error: “Password must contain at least one special character (+-*&^%$€!")”_
+**Write a test for this**
+
+Write corresponding tests and modify the function to pass them. Example:
+
+Final Test:
+Write a test for a password that satisfies all conditions, and ensure it returns an empty string.
+
+```cpp
+TEST(checkPassword, ValidPassword) {
+    EXPECT_EQ("", checkPassword("Passw0rd!2"));
+}
+```
+
+## Advanced Steps (Optional)
+
+### Refactor Code for Reusability:
+
+Refactor your validation function into smaller, reusable functions. For example:
+
+```
+bool hasAtLeast8Chars(std::string password);
+bool hasAtLeast2Numbers(std::string password);
+bool hasCapitalLetter(std::string password);
+```
+
+### Add More Complexity:
+
+Implement additional password strength rules:
+No repeating characters more than 3 times in a row.
+Cannot contain common dictionary words (like "password", "123456").
+Write tests for these additional rules.
+
+---
+
+Once all tests pass, submit your test.cpp file on Blackboard under the relevant Labwork assignment.
+
+---
+
+## Useful info:
+
+[string::find()](https://cplusplus.com/reference/string/string/find/)
+
+[isUpper(c)](https://cplusplus.com/reference/cctype/isupper/?kw=isUpper)
+
+[isDigit(c)](https://cplusplus.com/reference/cctype/isdigit/)
