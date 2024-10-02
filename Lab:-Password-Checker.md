@@ -101,7 +101,9 @@ Write a test for this
 
 By now your first test might start failing again. Why? 
 
-Refactor the tests to handle multiple conditions. This is tricky, we want to be able to add new rules without changing the existing tests. EXPECT_EQ is not going to work anymore.
+Refactor the tests to handle multiple conditions. This is tricky, we want to be able to add new rules without changing the existing tests. EXPECT_EQ on it's own is not going to work anymore for this situation. We are going to add more and more rules, and the first test will probably be breaking many of them, so the return value will contain several error messages.
+
+Modify the previous tests to check if the return value *contains* the correct error message, instead of checking for equality
 
 
 Re-run all tests
