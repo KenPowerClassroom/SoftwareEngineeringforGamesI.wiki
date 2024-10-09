@@ -2,6 +2,8 @@
 
 To sync a local Git repository to two remote repositories, you can configure multiple remotes in your Git configuration. Here’s how you can set it up and push changes to both remotes:
 
+0. Make sure you are either an owner or collaborator to both target repos. Go to Settings/collaborators in both repos and ensure you have write access.
+
 1. Add Multiple Remotes
 Suppose you already have a remote repository called origin. You can add a second remote called 'other' (or any name you prefer e.g 'Mary'):
 
