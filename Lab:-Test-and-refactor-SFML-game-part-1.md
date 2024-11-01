@@ -4,7 +4,7 @@ Get your starter code here: https://classroom.github.com/a/IB_oP7Rw
 
 In the repository there are 16 classic arcade games. Play some of the games. Look at the source code for some of the games. Choose one game to work on for this assignment. I recommend choosing one of Tetris, Minesweeper, Arkanoid, Racing, or Bejewelled. You can choose some other game, but it might be too simple or too complex for this assignment. You cannot choose Xonix as that is used as an example for refactoring and tests. 
 
-During this part of the assignment, only modify the file containing the game code you are working on, and don't delete any other files in the project.  
+During this part of the assignment, **only modify the file containing the game code you are working on, and don't delete any other files in the project. ** 
 
 # Understanding the code
 
@@ -12,7 +12,7 @@ Understanding an unfamiliar codebase can be a daunting challenge. The code in th
 
 ## Start reading the code
 
-Read the code for you game, you will probably not understand most the code straight away, that is OK and expected. You will need to read the code a few times. You will begin to understand what various lines of code do. 
+Read the code for your game, you will probably not understand most the code straight away, that is OK and expected. You will need to read the code a few times. You will begin to understand what various lines of code do. 
 
 Spend time reading through the code. Start with the main game loop or entry point of the application and follow the flow of the game's execution. Take notes on how different parts of the game are structured. What are the 3 or 4 "big" tasks that are done in the game loop? 
 
