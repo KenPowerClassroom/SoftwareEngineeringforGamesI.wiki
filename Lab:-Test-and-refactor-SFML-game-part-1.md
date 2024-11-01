@@ -2,9 +2,9 @@ Get your starter code here: https://classroom.github.com/a/IB_oP7Rw
 
 # Choose a game to refactor & test
 
-In the repository there are 16 classic arcade games. Play some of the games. Look at the source code for some of the games. Choose one game to work on for this assignment. I recommend choosing one of Tetris, Minesweeper, Arkanoid, Racing, or Bejewelled. You can choose some other game, but it might be too simple or too complex for this assignment. You cannot choose Xonix as that is used as an example for refactoring and tests. 
+In the repository there are 16 classic arcade games. Play some of the games. Look at the source code for some of the games. Choose one game to work on for this assignment. I recommend choosing one of Tetris, Minesweeper, Arkanoid, Racing, or Bejewelled. You can choose some other game, but it might be too simple or too complex for this assignment. You cannot choose Xonix as that is used as an example for refactoring and tests [see examples here](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/wiki/Case-study:-Refactoring-Xonix). 
 
-During this part of the assignment, **only modify the file containing the game code you are working on, and don't delete any other files in the project. ** 
+During this part of the assignment, **only modify the file containing the game code you are working on, and don't delete any other files in the project.** 
 
 # Understanding the code
 
