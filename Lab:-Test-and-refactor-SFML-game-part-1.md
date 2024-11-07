@@ -58,6 +58,8 @@ commits you want to submit for this assignment and paste them into the "Create S
 This project was written for SFML-32bit version 2.5.1, but you can configure it to use the latest SFML version, just change it  in the project properties . You will need to change the linker libraries and include directories (see images below)
 
 ![image](https://github.com/user-attachments/assets/f40c39c1-52ff-4078-aab1-e82ac070a858)
+
+
 ![image](https://github.com/user-attachments/assets/6075d1e8-f0a6-497c-ad9d-5a865b520fae)
 
 
