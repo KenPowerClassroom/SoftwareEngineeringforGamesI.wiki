@@ -27,11 +27,11 @@ Your choice of tests will depend on your game's specifics. Consider these sugges
 
 * Physics Behavior Test: Assess whether a ball or similar object correctly bounces upon hitting other objects, considering angles and physics properties.
 
-* Projectile Test: Verify that a bullet or any other projectile is visible and behaves as expected when fired.
+* Projectile Test: Verify that a bullet or any other projectile _becomes_ visible and behaves as expected when fired.
 
 ## Submission Requirements:
 
-Submit 2 files to blackboard
+On Blackboard Submit github links to these files
 * test.cpp - the file containing your 4 google unit tests
 * [subject under test].hpp the file containing the function or class being tested
 
