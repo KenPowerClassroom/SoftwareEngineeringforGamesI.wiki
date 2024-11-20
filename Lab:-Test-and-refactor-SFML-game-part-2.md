@@ -31,9 +31,9 @@ Your choice of tests will depend on your game's specifics. Consider these sugges
 
 ## Submission Requirements:
 
-On Blackboard Submit github links to these files
-* test.cpp - the file containing your 4 google unit tests
-* [subject under test].hpp the file containing the function or class being tested
+On Blackboard Submit Github **links** to these files
+* test.cpp - the file containing your 4 google unit tests (link will look like this https://github.com/KenPowerClassroom/sfml2024-kenpower/blob/master/Tests/test.cpp)
+* <subject_under_test>.hpp the file containing the function or class being tested
 
 ## Grading
 
