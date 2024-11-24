@@ -2,7 +2,7 @@ You are invited to use our experimental learning app.
 
 Please login to the system https://compucore.itcarlow.ie/SoftwareSkills/web, you will need a google account to login.
 
- 
+Use the code 100704 when you first sign in
 
 First time you login, please select the "Code_Smells" and "User Stories" skills.
 
