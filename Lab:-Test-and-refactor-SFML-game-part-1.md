@@ -42,7 +42,10 @@ Do at least 5 different types of refactoring. After each refactoring, run the ga
 - Duplicate code - Two code fragments look almost identical
 - Any other sensible refactoring's (even if you don't know name of the refactor)
 
-**Important: extract at least one (non-trivial) function or class which will be testable**  <==========
+## Important: 
+
+**extract at least one (non-trivial) function or class into it's own class, which will need to be testable**  <==========
+**This function or class should _not_ use anything from SFML or any other part of the game** separating code from dependencies like this is an important skill in programming. If your new file has includes SFML or includes a file that includes SFML, it will make testing far more difficult.
 
 # Submission - Slightly complex process, so read carefully and compare your submission to the screenshot at the end
 
