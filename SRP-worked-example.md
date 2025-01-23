@@ -118,3 +118,69 @@ public:
     }
 };
 ```
+
+## Player Class Using Composition
+
+```class Player {
+public:
+    // Delegate movement
+    void move(int x, int y) {
+        movementService.move(x, y);
+        lastX = x; // Track position for rendering
+        lastY = y;
+    }
+
+    // Delegate health management
+    void takeDamage(int damage) {
+        healthService.takeDamage(damage);
+    }
+
+    // Delegate inventory management
+    void addItem(const std::string& item) {
+        inventoryService.addItem(item);
+    }
+
+    // Delegate rendering
+    void render() {
+        renderingService.render(lastX, lastY);
+    }
+
+private:
+    MovementService movementService;
+    HealthService healthService;
+    InventoryService inventoryService;
+    RenderingService renderingService;
+
+    int lastX = 0; // For rendering purposes
+    int lastY = 0;
+};
+```
+
+## How to Use the Refactored Player Class
+
+```
+int main() {
+    Player player;
+
+    // Movement
+    player.move(5, 10);
+
+    // Health
+    player.takeDamage(20);
+
+    // Inventory
+    player.addItem("Sword");
+
+    // Rendering
+    player.render();
+
+    return 0;
+}
+```
+
+## Advantages of Composition-Based Design
+
+1. Separation of Concerns: Each responsibility is encapsulated in its own class.
+1. Reusability: Movement, health, inventory, and rendering logic can be reused by other entities (e.g., enemies, NPCs).
+1. Flexibility: Changes to one service (e.g., inventory logic) won’t affect others, reducing bugs.
+1. Testability: Each service can be tested independently, making debugging easier.
