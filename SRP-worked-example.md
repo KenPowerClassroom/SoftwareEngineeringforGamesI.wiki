@@ -121,7 +121,8 @@ public:
 
 ## Player Class Using Composition
 
-```class Player {
+```
+class Player {
 public:
     // Delegate movement
     void move(int x, int y) {
