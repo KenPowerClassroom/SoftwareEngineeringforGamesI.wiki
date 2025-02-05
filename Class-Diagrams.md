@@ -1,4 +1,4 @@
-# Class Diagram Case study 1
+# Class Diagram case study 1
 
 ```mermaid
 classDiagram
@@ -29,7 +29,7 @@ Car <|-- ElectricCar
 class MotorBike
 
 Vehicle <|.. MotorBike
-Vehicle <|.. Lorry
+Lorry ..|> Vehicle
 ```
 
 #### Which statements below is true of the diagram above?
