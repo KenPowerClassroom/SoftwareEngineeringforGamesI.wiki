@@ -57,26 +57,43 @@ Lorry ..|> Vehicle
 ---
 
 
+# Class Diagram case study 2
+
 ```mermaid
 classDiagram
-    Animal <|-- Duck
-    Animal <|-- Fish
-    Animal <|-- Zebra
-    Animal : +int age
-    Animal : +String gender
-    Animal: +isMammal()
-    Animal: +mate()
-    class Duck{
-      +String beakColor
-      +swim()
-      +quack()
-    }
-    class Fish{
-      -int sizeInFeet
-      -canEat()
-    }
-    class Zebra{
-      +bool is_wild
-      +run()
-    }
+
+class A
+class B
+class C
+class D
+
+A --|> B
+A *-- C
+C o-- D
+D --> B
+C .. B
+
 ```
+
+#### Which statement below on the above diagram are true
+
+- [ ] A inherits from B.  
+- [ ] A has a composition relationship with C.  
+- [ ] C has an aggregation relationship with D.  
+- [ ] D has a dependency on B.  
+- [ ] C has an association with B.  
+- [ ] A has a generalization relationship with C.  
+- [ ] D is associated with B via a directed association.  
+- [ ] A depends on D.  
+- [ ] C is a subclass of B.  
+- [ ] C is an abstract class.  
+- [ ] A is the parent class of B.  
+- [ ] C has a weak relationship with B.  
+- [ ] D has a strong ownership relationship with C.  
+- [ ] A and C are connected via an aggregation relationship.  
+- [ ] B inherits from A.  
+- [ ] C is part of A in a composition relationship.  
+- [ ] D uses B but does not own it.  
+- [ ] The relationship between C and D is dependency.  
+- [ ] A implements B as an interface.  
+- [ ] The relationship between C and B is composition.  
