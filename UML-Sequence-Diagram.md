@@ -152,8 +152,9 @@ In an RPG-style game, the **Player** can interact with an **NPC** to receive inf
 1. The **Player** presses a key/button to talk to the **NPC**.  
 2. The **Game Engine** detects the interaction and fetches the NPC’s dialogue.  
 3. The **Dialogue Manager** determines the correct dialogue based on the game state.  
-4. The **UI Manager** displays the dialogue on the screen.  
-5. The **Player** can respond (e.g., choose a reply or exit the conversation).  
+4. The **UI Manager** displays the dialogue on the screen, together with possible player responses and exit dialog option.  
+5. The **Player** can either:
+    select a response or exit the dialog  
 6. The **Game Engine** updates the game state if necessary (e.g., starting a quest).  
 
 ---
