@@ -86,7 +86,6 @@ sequenceDiagram
 - If the **Enemy's health** is still above 0, it survives.  
 - If its health reaches 0 or below, the **Game Engine** removes it from the game.  
 
-Would you like an **extended version** with more interactions like power-ups or special abilities? 🚀
 
 ## How to Read a Sequence Diagram
 
@@ -132,7 +131,7 @@ sequenceDiagram
 
 ## Creation and destruction
 
-Dynamic creation and destruction can also be shown (script broken until github migrates to 10.5.*):
+Dynamic creation and destruction can also be shown:
 
 ```mermaid
 sequenceDiagram
@@ -178,7 +177,7 @@ In an RPG-style game, the **Player** can interact with an **NPC** to receive inf
 
 
 ### **Expected Outcome**  
-Students should create a sequence diagram that clearly shows:  
+A sequence diagram that clearly shows:  
 ✅ The **Player’s** interaction with the **NPC**  
 ✅ The **Game Engine’s** role in processing the dialogue  
 ✅ The **Dialogue Manager** selecting the correct text  
