@@ -144,5 +144,74 @@ sequenceDiagram
     A-xB: delete
 
 ```
-![image](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/assets/105429/130b7f99-8930-4b62-90c3-c34b2bc629a8)
+
+### **In-Class Exercise: Sequence Diagram for NPC Dialogue Interaction**  
+
+#### **Scenario: Player Talks to a Non-Playable Character (NPC)**  
+In an RPG-style game, the **Player** can interact with an **NPC** to receive information or start a quest. The interaction follows these steps:  
+1. The **Player** presses a key/button to talk to the **NPC**.  
+2. The **Game Engine** detects the interaction and fetches the NPC’s dialogue.  
+3. The **Dialogue Manager** determines the correct dialogue based on the game state.  
+4. The **UI Manager** displays the dialogue on the screen.  
+5. The **Player** can respond (e.g., choose a reply or exit the conversation).  
+6. The **Game Engine** updates the game state if necessary (e.g., starting a quest).  
+
+---
+
+### **Task for Students**  
+
+**Instructions:**  
+1. **Draw a sequence diagram** to represent this interaction.  
+2. Include the following participants:  
+   - **Player**  
+   - **Game Engine**  
+   - **NPC**  
+   - **Dialogue Manager**  
+   - **UI Manager**  
+3. Model the **sequence of messages** exchanged.  
+4. Use **alt** fragments for cases where:  
+   - The NPC has multiple dialogue options.  
+   - The player can start a quest or exit the conversation.  
+
+---
+
+### **Bonus Challenge (For Stronger Students)**  
+Modify the diagram to include **different types of NPC interactions**, such as:  
+- **Shopkeeper NPC** (allows the player to buy/sell items)  
+- **Quest Giver NPC** (starts a quest if conditions are met)  
+
+---
+
+### **Expected Outcome**  
+Students should create a sequence diagram that clearly shows:  
+✅ The **Player’s** interaction with the **NPC**  
+✅ The **Game Engine’s** role in processing the dialogue  
+✅ The **Dialogue Manager** selecting the correct text  
+✅ The **UI Manager** displaying the conversation  
+
+```mermaid
+sequenceDiagram
+    participant Player
+    participant GameEngine
+    participant NPC
+    participant DialogueManager
+    participant UIManager
+
+    Player ->> GameEngine: Press "Talk" button
+    GameEngine ->> NPC: Request dialogue
+    NPC ->> DialogueManager: Fetch dialogue based on game state
+    DialogueManager ->> GameEngine: Return dialogue text
+    GameEngine ->> UIManager: Display dialogue
+    UIManager ->> Player: Show dialogue options
+    
+    alt Player chooses a response
+        Player ->> GameEngine: Select dialogue option
+        GameEngine ->> DialogueManager: Process response
+        DialogueManager ->> GameEngine: Update game state (if needed)
+        GameEngine ->> UIManager: Display next dialogue
+    else Player exits conversation
+        Player ->> UIManager: Close dialogue window
+    end
+
+```
 
