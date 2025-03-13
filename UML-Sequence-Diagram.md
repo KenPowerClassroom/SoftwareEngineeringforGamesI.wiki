@@ -175,12 +175,6 @@ In an RPG-style game, the **Player** can interact with an **NPC** to receive inf
 
 ---
 
-### **Bonus Challenge (For Stronger Students)**  
-Modify the diagram to include **different types of NPC interactions**, such as:  
-- **Shopkeeper NPC** (allows the player to buy/sell items)  
-- **Quest Giver NPC** (starts a quest if conditions are met)  
-
----
 
 ### **Expected Outcome**  
 Students should create a sequence diagram that clearly shows:  
