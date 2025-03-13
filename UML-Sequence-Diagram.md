@@ -193,15 +193,16 @@ sequenceDiagram
 
     Player ->> GameEngine: Press "Talk" button
     GameEngine ->> NPC: Request dialogue
-    NPC ->> DialogueManager: Fetch dialogue based on game state
+    NPC ->> DialogueManager: Fetch dialogue based on NPC state
     DialogueManager ->> GameEngine: Return dialogue text
     GameEngine ->> UIManager: Display dialogue
     UIManager ->> Player: Show dialogue options
     
     alt Player chooses a response
-        Player ->> GameEngine: Select dialogue option
+        Player ->> UIManager: Select dialogue option
+        UIManager ->> GameEngine: Dialog response
         GameEngine ->> DialogueManager: Process response
-        DialogueManager ->> GameEngine: Update game state (if needed)
+        DialogueManager ->> GameEngine: Update game state (if needed) (e.g start quest)
         GameEngine ->> UIManager: Display next dialogue
     else Player exits conversation
         Player ->> UIManager: Close dialogue window
