@@ -77,3 +77,83 @@ sequenceDiagram
 
 
 ```
+
+***
+
+## loops and decisions
+
+```
+sequenceDiagram
+
+    loop each frame
+        Game -->> Player : update
+        Game -->> Game : render
+    end
+```
+
+```mermaid
+sequenceDiagram
+
+    loop each frame
+        Game -->> Player : update
+        Game -->> Game : render
+    end
+```
+
+```
+sequenceDiagram
+
+    opt ghost is active
+        Game -->> ghost : update
+    end
+
+    alt normal game mode
+        Game-->> ghost : chase player
+    else power pill active
+        Game-->> ghost : avoid player
+end
+```
+
+```mermaid
+sequenceDiagram
+
+    opt ghost is active
+        Game -->> ghost : update
+    end
+
+    alt normal game mode
+        Game-->> ghost : chase player
+    else power pill active
+        Game-->> ghost : avoid player
+end
+```
+
+***
+
+## Create/destroy
+
+```
+sequenceDiagram
+    Alice->>Bob: Hello Bob, how are you ?
+    Bob->>Alice: Fine, thank you. And you?
+    create participant Carl
+    Alice->>Carl: Hi Carl!
+    Carl ->> Bob : Where am I?
+    destroy Carl
+    Alice-xCarl: We are too many
+    destroy Bob
+    Bob->>Alice: I agree
+```
+
+```mermaid
+sequenceDiagram
+    Alice->>Bob: Hello Bob, how are you ?
+    Bob->>Alice: Fine, thank you. And you?
+    create participant Carl
+    Alice->>Carl: Hi Carl!
+    Carl ->> Bob : Where am I?
+    destroy Carl
+    Alice-xCarl: We are too many
+    destroy Bob
+    Bob->>Alice: I agree
+```
