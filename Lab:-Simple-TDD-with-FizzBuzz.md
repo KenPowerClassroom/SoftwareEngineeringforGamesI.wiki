@@ -59,3 +59,5 @@ Add the following asserts to test for this behaviour. Then check that the tests 
 ## When finished, submit your code. Follow these instructions carefully:
 
 1. Push you work to the GitHub classroom repository created for you
+<img width="1302" height="689" alt="image" src="https://github.com/user-attachments/assets/9c1ee7d1-2e6d-43b3-b057-a0769fb501f1" />
+
