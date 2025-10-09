@@ -81,6 +81,12 @@ void createCharacter(std::string name, std::string type, int health, int mana, i
 ## Feature Envy
 This smell arises when a method accesses the data of another object more than its own data. It might be a sign that the method belongs in a different class. Moving the method to the class where it fits best can often resolve this issue.
 
+### Signs of Feature Envy
+
+* Calls to another object’s getters/setters.
+* A single class constantly another class’s data.
+* The method probably belongs inside that other class.
+
 ```
 // Code smell: Feature envy
 // Player.h
