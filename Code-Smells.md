@@ -83,26 +83,34 @@ This smell arises when a method accesses the data of another object more than it
 
 ```
 // Code smell: Feature envy
+// Player.h
 class Player {
 public:
     int getX() const { return x; }
     int getY() const { return y; }
     // ... other members and methods
-
+    void setPos(int _x, int _y){x=x_x;y=_y}
 private:
     int x, y;
 };
 
+// EnemyAI.h
 class EnemyAI {
 public:
     void attractPlayer(Player& player) {
         int playerX = player.getX(); // Envy of Player's position data
         int playerY = player.getY();
-        // Logic to move the player towards me
+        // Logic to move towards the player
+        player.setPos(
+            (positionX - playerX) * 0.1,
+            (positionY - playerY) * 0.1,
+        );
+            
     }
     // ... other members and methods
-};
-```
+private:
+    int positionX, positionY;
+};```
 
 [refactor feature envy](https://gist.github.com/kenpower/d57a711f7a0a4b39e57b1a4724723c1a)
 
