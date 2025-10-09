@@ -166,6 +166,7 @@ void takeDamage(int damage) {
 }
 
 ```
+[Encapsulate primitive](https://gist.github.com/kenpower/c62d54bce83f611b31d88b20d2818575)
 
 ## Data Clumps
 
@@ -186,7 +187,7 @@ private:
     int velocityX, velocityY; // Velocity could be a Vector class
 };
 
-[Encapsulate primitive](https://gist.github.com/kenpower/c62d54bce83f611b31d88b20d2818575)
+
 
 // Refactoring would involve creating classes like Position, Size, and Velocity.
 ```
