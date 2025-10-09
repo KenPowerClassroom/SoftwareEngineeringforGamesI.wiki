@@ -29,18 +29,9 @@ deduplicate version [here](https://gist.github.com/kenpower/4e7e47cf56451a8beac6
 ## Long Method
 A method that is too long is hard to understand and maintain. It often contains many lines of code with different levels of abstraction and sometimes with embedded comments to explain the logic. Breaking the method into smaller methods, each doing a single part of the task, can make the code cleaner and more reusable.
 
-```
-// Code smell: Long method that does too many things
-void updateGameWorld(World& gameWorld) {
-    // Process player input
-    // Update all game entities
-    // Perform collision detection
-    // Update game state
-    // Render game world
-    // ... and much more
-    // This method should be refactored into smaller, focused methods.
-}
-```
+[A long Method](https://gist.github.com/kenpower/7bc60474902632b452c86baa8205b783)
+
+[A long Method refactored](https://gist.github.com/kenpower/4799a560615f2979b0da2e38485acdb8)
 
 ## Large Class
 A class with too many fields and methods is difficult to comprehend and may be taking on too many responsibilities. This goes against the Single Responsibility Principle, which states that a class should only have one reason to change. Such classes should be broken down into smaller, more focused classes.
