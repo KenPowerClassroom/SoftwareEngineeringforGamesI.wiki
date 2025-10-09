@@ -110,7 +110,9 @@ public:
     // ... other members and methods
 private:
     int positionX, positionY;
-};```
+};
+
+```
 
 [refactor feature envy](https://gist.github.com/kenpower/d57a711f7a0a4b39e57b1a4724723c1a)
 
