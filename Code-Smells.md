@@ -148,6 +148,12 @@ public:
 
 [refactored version](https://gist.github.com/kenpower/77e254dc4e7e517429485d8c50e6ba48)
 
+### Difference between Feature Envy and Inappropriate Intimacy
+
+- Feature Envy = a method is in the wrong home.
+- Inappropriate Intimacy = two homes have no fences at all.
+
+
 ## Primitive Obsession
 
 Using primitives instead of small objects for simple tasks can lead to code that is less clear and more difficult to maintain. For example, using a string to represent a phone number instead of a PhoneNumber class. Introducing value objects can often make the code more robust and readable.
