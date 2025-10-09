@@ -214,57 +214,6 @@ This smell is evident when a single change affects many classes in small ways. I
 
 These code smells often indicate areas of the code that could benefit from refactoring. The goal of addressing these smells is to improve the codebase so that it's easier to understand, maintain, and extend.
 
-```
-// Player.h
-class Player {
-public:
-    // ...
-    void savePlayerData(std::ofstream& out) {
-        out << playerName << std::endl;
-        out << playerLevel << std::endl;
-        // Save other player-specific details
-    }
+[Code needing Shotgun surgery](https://gist.github.com/kenpower/e3853c0b8d4b2d2b7b04d45bcd709bc8#file-shotgun_surgery-cpp)
 
-private:
-    std::string playerName;
-    int playerLevel;
-    // Other player-specific details
-};
-
-// Enemy.h
-class Enemy {
-public:
-    // ...
-    void saveEnemyData(std::ofstream& out) {
-        out << enemyType << std::endl;
-        out << healthPoints << std::endl;
-        // Save other enemy-specific details
-    }
-
-private:
-    std::string enemyType;
-    int healthPoints;
-    // Other enemy-specific details
-};
-
-// Item.h
-class Item {
-public:
-    // ...
-    void saveItemData(std::ofstream& out) {
-        out << itemName << std::endl;
-        out << quantity << std::endl;
-        // Save other item-specific details
-    }
-
-private:
-    std::string itemName;
-    int quantity;
-    // Other item-specific details
-};
-
-// Now, if we decide to add a timestamp for the save data, we have to modify the save method for every class.
-
-```
-
-Refactor [here](https://gist.github.com/kenpower/e3853c0b8d4b2d2b7b04d45bcd709bc8)
+Refactor [here](https://gist.github.com/kenpower/e3853c0b8d4b2d2b7b04d45bcd709bc8#file-refactor_shotgun_surgery-cpp)
