@@ -89,7 +89,7 @@ public:
     int getX() const { return x; }
     int getY() const { return y; }
     // ... other members and methods
-    void setPos(int _x, int _y){x=x_x;y=_y}
+    void setPos(int _x, int _y){x=_x; y=_y}
 private:
     int x, y;
 };
