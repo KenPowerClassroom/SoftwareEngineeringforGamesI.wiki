@@ -47,6 +47,9 @@ Your task is to implement a basic inventory system for the Groggy Goblin. This w
 
 1. Pair Up: Work in pairs. One person is the "Driver" (writes code), the other is the "Navigator" (reviews, strategizes, suggests tests). Switch roles frequently (e.g.,  after each test passes).
 
+    - Add your Names as comments to the top of test.cpp
+    - whoever is committing, should add their initials to commit message
+
 2. TDD First:_For every feature, write a failing test first, then write the minimum amount of code to make the test pass, then refactor. Think about edge cases for your tests (e.g., removing an item that isn't there, adding an item with zero weight, an empty inventory).
 
 
