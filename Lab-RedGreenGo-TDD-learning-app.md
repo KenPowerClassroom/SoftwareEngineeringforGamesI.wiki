@@ -2,6 +2,8 @@
 
 Work in pairs with two PCs, on one PC run this [app](https://kenpower.github.io/RedGreenGoWeb/) , on the other PC run VisualStudio with a new GoogleTest project.
 
+Important: **_At each step, write the SIMPLEST test you can imagine_**
+
 You are to write code for a FizzBuzz function, BUT only write the code as instructed by the RedGreenGo game:
 
 A `std::string fizzbuzz(int)` function takes a number as input and returns:
