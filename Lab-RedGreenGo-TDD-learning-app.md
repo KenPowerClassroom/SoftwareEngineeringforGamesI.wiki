@@ -17,7 +17,7 @@ A `std::string fizzbuzz(int)` function takes a number as input and returns:
 ***
 
 
-When finished, discuss your experience with your partner. [Write your observations here.](https://blackboard.itcarlow.ie/webapps/assessment/take/launchAssessment.jsp?course_id=_27347_1&content_id=_947691_1&mode=cpview) Both people in pair should do this individually
+When finished, discuss your experience with your partner. Write your observations in the assignment. Both people in pair should do this individually
 
 ## QUESTION 1
 
