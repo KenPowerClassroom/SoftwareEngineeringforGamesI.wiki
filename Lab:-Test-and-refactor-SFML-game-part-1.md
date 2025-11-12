@@ -1,6 +1,6 @@
 Get your starter code here: https://classroom.github.com/a/qObzKUBL
 
-Deadline: Friday 15th Nov 23:59
+Deadline: Friday 28th Nov 23:59
 
 # Choose a game to refactor & test
 
