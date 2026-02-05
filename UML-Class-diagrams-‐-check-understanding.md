@@ -4,7 +4,6 @@
 classDiagram
 
 class Vehicle{
- -speed : int
  +turn() angle
 }
 
