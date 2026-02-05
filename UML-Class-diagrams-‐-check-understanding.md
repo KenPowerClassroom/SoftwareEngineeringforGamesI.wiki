@@ -45,7 +45,7 @@ Lorry ..|> Vehicle
 - [ ] The `brake(force:Newtons)` method in Car is private.  
 - [ ] An object of ElectricCar is also an instance of Car.  
 - [ ] Vehicle is an abstract class.  
-- [ ] The `range()` method exists in ElectricCar.  
+- [ ] The `range()` method exists in Car.  
 - [ ] Car has a method named `addFuel()`.  
 - [ ] Vehicle is an interface, not a concrete class.  
 - [ ] All classes in the diagram inherit from Car.  
