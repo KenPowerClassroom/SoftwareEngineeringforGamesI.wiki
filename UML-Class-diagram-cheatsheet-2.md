@@ -28,7 +28,10 @@ classDiagram
         -nameProperty: String
         +isActive() boolean
     }
-    
+```
+```mermaid
+classDiagram
+
     %% Inheritance Example
     class Animal {
         <<abstract>>
@@ -48,7 +51,10 @@ classDiagram
         +serialize() string
     }
     DataModel ..|> Serializable : implements
-    
+```
+
+```mermaid
+classDiagram
     %% Association (bidirectional)
     class Teacher
     class Student
@@ -78,8 +84,8 @@ classDiagram
     UserAccount *-- "1" UserName : has
     
     %% Notes
-    note for UserAccount "UserName can't exist\nas separate parts away\nfrom UserAccount"
-    note for Professor "Professor has many classes.\nClasses can survive if\nProfessor is disposed"
+    note for UserAccount "UserName can't exist<br>as separate parts away<br>from UserAccount"
+    note for Professor "Professor has many classes.<br>Classes can survive if<br>Professor is disposed"
 ```
 
 ## Quick Reference
