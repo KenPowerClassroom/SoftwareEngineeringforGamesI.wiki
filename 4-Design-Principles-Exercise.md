@@ -1,4 +1,4 @@
-# Kent Beck's 4 Rules of Simple Design — Lecture Exercises
+# Kent Beck's 4 Rules of Simple Design — Lecture Exercise
 
 **The rules (priority order):**
 1. Passes the tests (it works)
