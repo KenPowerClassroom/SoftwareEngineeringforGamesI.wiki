@@ -136,7 +136,7 @@ Some may argue:
 * **Good cohesion** → emailing is part of order processing
 * **Lower cohesion** → emailing should be handled by a **NotificationService**
 
-Deep dive into this example
+[Deep dive into this example](https://github.com/KenPowerClassroom/SoftwareEngineeringforGamesI/wiki/Cohesion-ambiguous-example-deep-dive)
 
 ---
 
