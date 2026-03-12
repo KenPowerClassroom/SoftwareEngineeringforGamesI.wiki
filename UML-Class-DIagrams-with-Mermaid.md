@@ -352,8 +352,8 @@ Use o-- for aggregation. The component can exist independently.
 	    Department o-- Student
 	    
 	    class University {
-	        +String name
-	        +String location
+	        +name :string
+	        +location: string
 	    }
 	    class Department {
 	        +String name
