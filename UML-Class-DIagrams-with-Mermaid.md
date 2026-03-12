@@ -1,4 +1,4 @@
-# Mermaid Class Diagrams - Student Notes
+# Mermaid Class Diagrams
 
 ## What is Mermaid?
 
