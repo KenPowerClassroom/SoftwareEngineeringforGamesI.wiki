@@ -67,10 +67,10 @@ Classes have data they store. Add attributes inside curly braces {}:
 ```mermaid
 classDiagram
     class Student {
-        String name
-        int studentID
-        String email
-        double gpa
+        name :string
+        studentID :int
+        email :string 
+        grade :float
     }
 ```
 ````
@@ -79,10 +79,10 @@ classDiagram
 ```mermaid
 classDiagram
     class Student {
-        String name
-        int studentID
-        String email
-        double gpa
+        name :string
+        studentID :int
+        email :string 
+        grade :float
     }
 ```
 
@@ -100,13 +100,14 @@ Methods are actions a class can perform. Add them after attributes. Methods use 
 ```mermaid
 classDiagram
     class Student {
-        String name
-        int studentID
-        String email
-        double gpa
+        name :string
+        studentID :int
+        email :string 
+        grade :float
+    
         enroll()
         dropCourse()
-        calculateGPA()
+        calculateGradeAvg() :float
     }
 ```
 ````
@@ -114,20 +115,22 @@ classDiagram
 ```mermaid
 classDiagram
     class Student {
-        String name
-        int studentID
-        String email
-        double gpa
+        name :string
+        studentID :int
+        email :string 
+        grade :float
         enroll()
         dropCourse()
-        calculateGPA()
+        calculateGradeAvg() :float
     }
 ```
 
 ## Part 2: Visibility Modifiers
 
 
-In object-oriented programming, we control access to class members using visibility modifiers:| Symbol | Meaning | Description |
+In object-oriented programming, we control access to class members using visibility modifiers:
+
+| Symbol | Meaning | Description |
 |--------|---------|-------------|
 | `+` | Public | Accessible from anywhere |
 | `-` | Private | Only accessible within the class |
@@ -138,15 +141,15 @@ In object-oriented programming, we control access to class members using visibil
 ```mermaid
 classDiagram
     class BankAccount {
-        +String accountNumber
-        +String accountHolder
-        -double balance
-        #String accountType
-        +deposit(amount)
-        +withdraw(amount)
-        +getBalance()
-        -calculateInterest()
-        #validateTransaction()
+        +accountNumber :string
+        +accountHolder :string
+        -balance :double
+        #accountType: string
+        +deposit(amount :double)
+        +withdraw(amount :double)
+        +getBalance() :double
+        -calculateInterest() :double
+        #validateTransaction() :bool
     }
 ```
 ````
@@ -155,14 +158,184 @@ classDiagram
 ```mermaid
 classDiagram
     class BankAccount {
-        +String accountNumber
-        +String accountHolder
-        -double balance
-        #String accountType
-        +deposit(amount)
-        +withdraw(amount)
-        +getBalance()
-        -calculateInterest()
-        #validateTransaction()
+        +accountNumber :string
+        +accountHolder :string
+        -balance :double
+        #accountType: string
+        +deposit(amount :double)
+        +withdraw(amount :double)
+        +getBalance() :double
+        -calculateInterest() :double
+        #validateTransaction() :bool
     }
 ```
+
+## Part 3: Relationships Between Classes
+
+#### Inheritance (Is-A Relationship)
+
+
+Use <|-- to show inheritance. The arrow points to the parent class.
+
+````markdown
+```mermaid
+classDiagram
+    Animal <|-- Dog
+    Animal <|-- Cat
+    Animal <|-- Bird
+    
+    class Animal {
+        +name :string
+        +age :int
+        +eat()
+        +sleep()
+    }
+    class Dog {
+        +breed :string
+        +bark()
+    }
+    class Cat {
+        +isIndoor :bool
+        +meow()
+    }
+    class Bird {
+        +canFly :bool
+        +chirp()
+    }
+```
+````
+
+```mermaid
+classDiagram
+    Animal <|-- Dog
+    Animal <|-- Cat
+    Animal <|-- Bird
+    
+    class Animal {
+        +name :string
+        +age :int
+        +eat()
+        +sleep()
+    }
+    class Dog {
+        +breed :string
+        +bark()
+    }
+    class Cat {
+        +isIndoor :bool
+        +meow()
+    }
+    class Bird {
+        +canFly :bool
+        +chirp()
+    }
+```
+
+#### Association (Uses/Knows About)
+
+
+Use --> to show a simple association (one class uses another):
+
+
+
+````markdown
+```mermaid
+classDiagram
+    Student --> Course
+    Professor --> Course
+    
+    class Student {
+        +name: string
+        +enroll()
+    }
+    class Course {
+        +courseCode :string
+        +title :string
+    }
+    class Professor {
+        +name :string
+        +teach()
+    }
+```
+````
+
+```mermaid
+classDiagram
+    Student --> Course
+    Professor --> Course
+    
+    class Student {
+        +name: string
+        +enroll()
+    }
+    class Course {
+        +courseCode :string
+        +title :string
+    }
+    class Professor {
+        +name :string
+        +teach()
+    }
+```
+
+Read as: "Student uses/enrolls in Course", "Professor teaches Course"
+
+
+#### Composition (Strong Ownership - Has-A)
+
+
+Use *-- for composition. The component cannot exist without the container.
+
+
+
+````markdown
+```mermaid
+classDiagram
+    House *-- Room
+    Room *-- Door
+    Room *-- Window
+    
+    class House {
+        +address :string
+        +numberOfFloors :int
+    }
+    class Room {
+        +type :string
+        +area : double
+    }
+    class Door {
+        +material :material
+        +isLocked :bool
+    }
+    class Window {
+        +width: double
+        +height:double 
+    }
+```
+````
+
+```mermaid
+classDiagram
+    House *-- Room
+    Room *-- Door
+    Room *-- Window
+    
+    class House {
+        +address :string
+        +numberOfFloors :int
+    }
+    class Room {
+        +type :string
+        +area : double
+    }
+    class Door {
+        +material :material
+        +isLocked :bool
+    }
+    class Window {
+        +width: double
+        +height:double 
+    }
+```
+
+Read as: "House HAS Rooms" (if you destroy the house, rooms are destroyed too)
