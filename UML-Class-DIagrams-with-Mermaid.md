@@ -60,7 +60,7 @@ The most basic form - just the class name:
 	    class Professor
 ```
 
-__ Note: You can declare multiple classes, one per line.__
+_Note: You can declare multiple classes, one per line._
 
 ### Adding Attributes (Properties)
 
@@ -93,8 +93,8 @@ classDiagram
 
 #### Key Points:
 
-* - List the attribute first, then the data type
-* - Common types: String, int, double, bool, Date
+* List the attribute first, then the data type
+* Common types: String, int, double, bool, Date
 
 ### Adding Methods (Functions)
 
@@ -431,7 +431,7 @@ Common Multiplicities
 
 - 1 - Exactly one
 - 0..1 - Zero or one
-- * - Zero or many
+- "*" - Zero or many
 - 1..* - One or many
 - 0..* - Zero or many (same as *)
 
@@ -460,7 +460,28 @@ Example: School System
 	    }
 ```
 ````
-
+```mermaid
+	classDiagram
+	    Student "1..*" --> "1..*" Course : enrolls in
+	    Professor "1" --> "1..*" Course : teaches
+	    Department "1" --> "*" Course : offers
+	    
+	    class Student {
+	        +name :string
+	        +studentID :string
+	    }
+	    class Course {
+	        +Sring courseCode :string
+	        +title :string
+	    }
+	    class Professor {
+	        +name :string
+	        +office :string
+	    }
+	    class Department {
+	        +name :string
+	    }
+```
 Read as:
 
 - A Student enrolls in 1 or more Courses
