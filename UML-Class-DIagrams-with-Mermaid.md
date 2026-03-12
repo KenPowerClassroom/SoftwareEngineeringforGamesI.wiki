@@ -339,3 +339,115 @@ classDiagram
 ```
 
 Read as: "House HAS Rooms" (if you destroy the house, rooms are destroyed too)
+
+
+Aggregation (Weak Ownership)
+
+
+Use o-- for aggregation. The component can exist independently.
+
+
+	classDiagram
+	    University o-- Professor
+	    Department o-- Student
+	    
+	    class University {
+	        +String name
+	        +String location
+	    }
+	    class Department {
+	        +String name
+	        +String building
+	    }
+	    class Professor {
+	        +String name
+	        +String specialty
+	    }
+	    class Student {
+	        +String name
+	        +int year
+	    }
+
+Read as: "University has Professors" (professors can exist without the university)
+
+
+---
+
+Dependency (Uses Temporarily)
+
+
+Use ..> for dependency (dashed line). One class temporarily uses another.
+
+
+	classDiagram
+	    OrderProcessor ..> PaymentGateway
+	    OrderProcessor ..> EmailService
+	    
+	    class OrderProcessor {
+	        +processOrder()
+	        +sendConfirmation()
+	    }
+	    class PaymentGateway {
+	        +processPayment()
+	    }
+	    class EmailService {
+	        +sendEmail()
+	    }
+
+Read as: "OrderProcessor depends on PaymentGateway"
+
+
+---
+
+Part 4: Multiplicity (Cardinality)
+
+
+Multiplicity shows how many instances of one class relate to another.
+
+Common Multiplicities
+
+- 1 - Exactly one
+
+- 0..1 - Zero or one
+
+- * - Zero or many
+
+- 1..* - One or many
+
+- 0..* - Zero or many (same as *)
+
+Example: School System
+
+	classDiagram
+	    Student "1..*" --> "1..*" Course : enrolls in
+	    Professor "1" --> "1..*" Course : teaches
+	    Department "1" --> "*" Course : offers
+	    
+	    class Student {
+	        +String name
+	        +int studentID
+	    }
+	    class Course {
+	        +String courseCode
+	        +String title
+	    }
+	    class Professor {
+	        +String name
+	        +String office
+	    }
+	    class Department {
+	        +String name
+	    }
+
+Read as:
+
+
+- A Student enrolls in 1 or more Courses
+
+- A Course has 1 or more Students
+
+- A Professor teaches 1 or more Courses
+
+- A Course is taught by exactly 1 Professor
+
+- A Department offers 0 or more Courses
