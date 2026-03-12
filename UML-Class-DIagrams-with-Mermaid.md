@@ -121,5 +121,48 @@ classDiagram
         enroll()
         dropCourse()
         calculateGPA()
-    }e
+    }
+```
+
+## Part 2: Visibility Modifiers
+
+
+In object-oriented programming, we control access to class members using visibility modifiers:| Symbol | Meaning | Description |
+|--------|---------|-------------|
+| `+` | Public | Accessible from anywhere |
+| `-` | Private | Only accessible within the class |
+| `#` | Protected | Accessible in class and subclasses |
+
+
+````markdown
+```mermaid
+classDiagram
+    class BankAccount {
+        +String accountNumber
+        +String accountHolder
+        -double balance
+        #String accountType
+        +deposit(amount)
+        +withdraw(amount)
+        +getBalance()
+        -calculateInterest()
+        #validateTransaction()
+    }
+```
+````
+
+
+```mermaid
+classDiagram
+    class BankAccount {
+        +String accountNumber
+        +String accountHolder
+        -double balance
+        #String accountType
+        +deposit(amount)
+        +withdraw(amount)
+        +getBalance()
+        -calculateInterest()
+        #validateTransaction()
+    }
 ```
