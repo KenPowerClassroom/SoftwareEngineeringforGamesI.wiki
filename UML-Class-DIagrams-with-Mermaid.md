@@ -18,6 +18,8 @@ Mermaid is a text-based diagramming tool that allows you to create diagrams usin
 
 ## Getting Started
 
+Below is a subset of mermaid syntax. **The full syntax is available [here](https://mermaid.js.org/syntax/classDiagram.html)**
+
 ### Basic Structure
 
 Every Mermaid class diagram starts with a code block:
