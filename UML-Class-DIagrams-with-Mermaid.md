@@ -491,3 +491,7 @@ Read as:
 - A Professor teaches 1 or more Courses
 - A Course is taught by exactly 1 Professor
 - A Department offers 0 or more Courses
+
+
+***
+**For all other mermaid class diagram features look [here](https://mermaid.js.org/syntax/classDiagram.html)**.
