@@ -41,6 +41,27 @@ If you get a loan from a bank, this allows you to make purchases faster. You pay
 
 The same thing can happen with code. You can temporarily speed up without writing tests for new features or cleaning up the code, but this will gradually slow your progress every day until you eventually pay off the debt by writing tests or cleaning the code.
 
+### Going bankrupt
+
+If the debt is never paid off, the interest keeps growing. Eventually every new feature takes longer than the last, every fix breaks something else, and nobody dares touch the code. The project has gone technically bankrupt: the codebase can no longer be repaired, and the only way out is to throw it away and rewrite it from scratch. A rewrite is expensive and risky, and it is exactly what regular refactoring is meant to avoid. Paying off small amounts of debt often keeps you solvent.
+
+### Real-world examples
+ 
+**Rewrites from scratch (and why they are risky)**
+
+* **Netscape (1998–2000).** Netscape threw away the Navigator 4 code and started again. It took nearly three years to ship Netscape 6, and Internet Explorer took the market in the meantime. Joel Spolsky's essay *"Things You Should Never Do, Part I"* (2000) uses this as the classic warning.
+* **Windows Longhorn (2004).** The code had become so tangled that Microsoft scrapped years of work and restarted from the Windows Server 2003 code. The result shipped late as Windows Vista.
+* **Digg v4 (2010).** A big-bang rewrite launched buggy and with features missing. Users moved to Reddit and never came back.
+
+**Bankruptcy: what happens when the debt is never paid**
+
+* **Knight Capital (2012).** A deployment accidentally reactivated old, unused code. In about 45 minutes it made roughly $440m of bad trades, and the firm had to be rescued and taken over.
+* **Southwest Airlines (2022).** An outdated crew-scheduling system couldn't cope with winter storm disruption, and the airline cancelled more than 16,000 flights.
+
+**Paying the debt off gradually**
+* **Firefox Quantum (2017).** Mozilla replaced parts of the browser engine with new Rust components one at a time instead of starting over. Compare this with Netscape, from the same browser family.
+
+
 # Types of refactoring
 
 We will look at these 7 refactoring strategies (although there are [[many more](https://refactoring.com/catalog/)](https://refactoring.com/catalog/))
