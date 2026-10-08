@@ -341,9 +341,9 @@ Problem: Do you have a method that returns a value but also changes something?
  
 Solution: Split the method into two separate methods. As you would expect, one of them should return the value and the other performs the change.
  
-This refactoring technique implements **Command–Query Separation (CQS)**, a principle introduced by Bertrand Meyer. This principle tells us to separate code responsible for getting data from code that changes something. (You may also meet CQRS, Command Query Responsibility Segregation. That is an architectural pattern built on the same idea, applied to whole systems rather than single methods.)
+This refactoring technique implements **Command–Query Separation (CQS)**, a principle introduced by Bertrand Meyer. This principle tells us to separate code responsible for getting data from code that changes something. 
  
-Code for getting data is named a query. Code for changing things in the visible state of an object is named a modifier. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s “side effects”, which often leads to runtime errors.
+Code for getting data is named a **query**. Code for changing things in the visible state of an object is named a **modifier**. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s** “side effects”**, which often leads to runtime errors.
  
 ```
 bool enemyInChamber(){
