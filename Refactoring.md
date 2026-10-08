@@ -45,9 +45,11 @@ If the debt is never paid off, the interest keeps growing. Eventually every new 
 * **Netscape (1998–2000).** Netscape threw away the Navigator 4 code and started again. It took nearly three years to ship Netscape 6, and Internet Explorer took the market in the meantime. Joel Spolsky's essay *"Things You Should Never Do, Part I"* (2000) uses this as the classic warning.
 * **Windows Longhorn (2004).** The code had become so tangled that Microsoft scrapped years of work and restarted from the Windows Server 2003 code. The result shipped late as Windows Vista.
 * **Digg v4 (2010).** A big-bang rewrite launched buggy and with features missing. Users moved to Reddit and never came back.
+
 **Bankruptcy: what happens when the debt is never paid**
 * **Knight Capital (2012).** A deployment accidentally reactivated old, unused code. In about 45 minutes it made roughly $440m of bad trades, and the firm had to be rescued and taken over.
 * **Southwest Airlines (2022).** An outdated crew-scheduling system couldn't cope with winter storm disruption, and the airline cancelled more than 16,000 flights.
+
 **Paying the debt off gradually**
 * **Firefox Quantum (2017).** Mozilla replaced parts of the browser engine with new Rust components one at a time instead of starting over. Compare this with Netscape, from the same browser family.
 # Refactoring in practice
@@ -60,15 +62,12 @@ Refactoring must not change behaviour, so you need a way to check that it hasn't
 3. **Run the tests after every step.** If a test fails, you know exactly which small change broke it. Undo it and try again.
 4. **Commit often.** Each green step is a safe point you can return to.
 5. **Don't mix refactoring with new features.** Either change the structure or change the behaviour, never both in the same step.
-## When to refactor
-* **The rule of three.** The first time, just do it. The second time you write something similar, wince but duplicate it. The third time, refactor.
-* **Before adding a feature.** Make the change easy, then make the easy change.
-* **When fixing a bug.** Code that is hard to understand is where bugs hide. Clean it up and the bug is often obvious.
-* **During code review.** A reviewer reading the code for the first time is the best judge of whether it is clear.
+ 
 ## When not to refactor
 * **When there are no tests**, and you can't add them. You have no way of knowing whether you've broken something.
 * **When the code is about to be thrown away** or replaced.
 * **When a deadline is today.** Make a note of the debt and come back to it.
+
 ## Let the IDE do it
 Modern IDEs automate the most common refactorings, and they update every reference for you, which is much safer than find-and-replace. In Visual Studio, right-click the code and choose **Quick Actions and Refactorings** (Ctrl + .) to Rename or Extract Function. Once these are one click, refactoring stops feeling like extra work.
  
