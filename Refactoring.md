@@ -1,13 +1,13 @@
 # Refactoring
 
-Refactoring is a disciplined technique for restructuring an existing body of code, altering its internal structure without changing its external behavior.
+Refactoring is a disciplined technique for restructuring an existing body of code, altering its internal structure without changing its external behaviour.
 
 Refactoring done well can transform
 an unintelligible mess into clean code and simple design.
 
 ## Dirty Code
 
-Dirty code is result of inexperience
+Dirty code is the result of inexperience
 multiplied by tight deadlines,
 mismanagement, and nasty
 shortcuts taken during the
@@ -16,13 +16,18 @@ development process.
 ### Technical debt
 Everyone does their best to write excellent code from scratch. There probably isn’t a programmer out there who intentionally writes unclean code to the detriment of the project. But at what point does clean code become unclean?
 
-The metaphor of “technical debt” in regards to unclean code was originally suggested by Ward Cunningham.
+The metaphor of “technical debt” with regard to unclean code was originally suggested by Ward Cunningham.
 
 If you get a loan from a bank, this allows you to make purchases faster. You pay extra for expediting the process - you don’t just pay off the principal, but also the additional interest on the loan. Needless to say, you can even rack up so much interest that the amount of interest exceeds your total income, making full repayment impossible.
 
 The same thing can happen with code. You can temporarily speed up without writing tests for new features or cleaning up the code, but this will gradually slow your progress every day until you eventually pay off the debt by writing tests or cleaning the code.
 
 ## Clean Code
+
+**Definition:** Clean code is code whose intent is obvious to a reader other than its author. Its names say what things are and do, each function does one thing, there is no duplication, and it is backed by tests. As a result, it can be changed safely and cheaply.
+
+> "Clean code is simple and direct. Clean code reads like well-written prose."
+> — Grady Booch, quoted in Robert C. Martin, *Clean Code* (2008)
 
 Clean code is code that is easy to read,
 understand and maintain. Clean code makes
@@ -32,13 +37,13 @@ of a resulting product
 
 *  Clean code is obvious for other programmers.
 *  Clean code doesn’t contain duplication.
-*  Clean code contains a minimal number of classes and other moving parts.
+*  Clean code contains a minimal number of classes and other moving parts. Minimal means no *unnecessary* classes, not as few as possible. A new class that gives a concept its own home and removes duplication (see Replace Primitive with Object) makes the code simpler overall.
 *  Clean code passes all tests.
 *  Clean code is easier and cheaper to maintain!
 
 # Types of refactoring
 
-We will look at these 7 refactoring strategies (although there are [many more](https://refactoring.com/catalog/))
+We will look at these 7 refactoring strategies (although there are [[many more](https://refactoring.com/catalog/)](https://refactoring.com/catalog/))
 
 1. Replace Magic Literal
 1. Rename
@@ -78,7 +83,7 @@ double potentialEnergy(mass, height) {
 Not all numbers are magical:
 
 ```
-double area = 2 * pi * radius  // 2 does not have a meaning,  it's just part of the eqn
+double circumference = 2 * pi * radius  // 2 does not have a meaning,  it's just part of the eqn
 
 for(i = 0; i < size; i++){...}  // the purpose of zero is obvious here 
 ```
@@ -111,7 +116,7 @@ Problem: You have a long method with code fragments that can be grouped together
 
 Solution: Move this code to a separate new method (or function) and replace the old code with a call to the method.
 
-The more lines found in a method, the harder it’s to figure out what the method does. This is the main reason for this refactoring.
+The more lines found in a method, the harder it is to figure out what the method does. This is the main reason for this refactoring.
 
 Besides eliminating rough edges in your code, extracting methods is also a step in many other refactoring approaches.
 
@@ -125,7 +130,7 @@ Besides eliminating rough edges in your code, extracting methods is also a step 
 
 ```
 void Game::update()
-// This function takes the keyboard input and updates the game world
+// This function takes the keyboard input and updates the game world // what is wrong with this comment???
 {
 	// update any game variables here ...
 
@@ -145,20 +150,19 @@ void Game::update()
 ```
 
 ```
-void updatePlayer(){
+void Game::updatePlayer(){
 	// Player functions
 	myPlayer.playerBoundary();
 	myPlayer.getDirection(); // gets direction of the player
 }
 
-void updateFollower(Follower& follower){
+void Game::updateFollower(Follower& follower){
 		follower.followPlayer(myPlayer);
 		follower.collision(myPlayer);
 		follower.loseLives(bullet);
 }
 
 void update()
-// This function takes the keyboard input and updates the game world
 {
         updatePlayer();
 
@@ -188,21 +192,21 @@ The main reason for extracting variables is to make a complex expression more un
 		{
 			score += 10; // 10 points every time the follower enemy is hit
 			bullet.firedFalse();
-			bullet.setPosition(); // places bullet out of the screen
+			bullet.setPosition(-1, -1); // places bullet out of the screen
 		}
 ```
 
 After Refactoring:
 
 ```
-                bulletBounds = bullet.getBody().getGlobalBounds();
-                followerBounds = followerEnemy[i].getBody().getGlobalBounds();
+                auto bulletBounds = bullet.getBody().getGlobalBounds();
+                auto followerBounds = followerEnemy[i].getBody().getGlobalBounds();
 		
                 if (bulletBounds.intersects(followerBounds))
 		{
-			score += 10; // 10 points every time the follower enemy is hit
-			bullet.firedFalse();
-			bullet.setPosition(); // places bullet out of the screen
+			score += 10; // 10 points every time the follower enemy is hit [magic number ???]
+			bullet.firedFalse(); //is this a good name???
+			bullet.setPosition(-1,-1); // places bullet out of the screen
 		}
 ```
 ## Replace Primitive with Object
@@ -222,24 +226,24 @@ class LoginAccount{
     string password;
     
     bool isPasswordValid() {...};
-    string printHiddenPassword(){
+    string printHiddenPassword(){ // good name??
        string hiddenPassword="";
        for(int i =0; i< password.size();i++)
            hiddenPassword+="*";
        return hiddenPassword;
     }
 
-}
+};
 ```
 
-After moving password behavior to it's own class:
+After moving password behavior to its own class:
 
 ```
 class LoginAccount{
     ...
     string username;
     Password password;
-}
+};
  
 class Password{
     string password;
@@ -252,11 +256,11 @@ class Password{
        return hiddenPassword;
     }
 
-}
+};
 
 ```
 
-Arrays (and other primitive data structures) are also candidates for this refactoring. A `Team` might be represented as an primitive array of `Players`. But a `Team` would also have it's own data and behaviors (Team's color, addPlayer, ...). 
+Arrays (and other primitive data structures) are also candidates for this refactoring. A `Team` might be represented as a primitive array of `Players`. But a `Team` would also have its own data and behaviors (Team's color, addPlayer, ...). 
 
 
 ## Remove Control Flag
@@ -266,12 +270,13 @@ Problem: You have a boolean variable that acts as a control flag.
 Solution: Instead of the variable, use break, continue and return.
 
 ```
-bool isEnemyinChamber(){
+bool isEnemyInChamber(){
     bool found = false;
     for(int i = 0; i < numEnemies; i++)
         if(! found) // only want to play music once
-            if(chamber.intersects(enemy[i]))
+            if(chamber.intersects(enemy[i])){
                 playScaryMusic();
+                health--;
                 found = true; 
             }
      return found;
@@ -279,9 +284,9 @@ bool isEnemyinChamber(){
 ```
 
 ```
-bool isEnemyinChamber(){
+bool isEnemyInChamber(){
     for(int i = 0; i < numEnemies; i++)
-            if(chamber.intersects(enemy[i]){
+            if(chamber.intersects(enemy[i])){
                 playScaryMusic();
                 health--;
                 return true; // quit for loop
@@ -295,7 +300,7 @@ Problem: Do you have a method that returns a value but also changes something?
 
 Solution: Split the method into two separate methods. As you would expect, one of them should return the value and the other performs the change.
 
-This factoring technique implements Command and Query Responsibility Segregation. This principle tells us to separate code responsible for getting data from code that changes something.
+This refactoring technique implements Command and Query Responsibility Segregation. This principle tells us to separate code responsible for getting data from code that changes something.
 
 Code for getting data is named a query. Code for changing things in the visible state of an object is named a modifier. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s “side effects”, which often leads to runtime errors.
 
@@ -315,10 +320,10 @@ if(enemyInChamber() == true)
 
 ```
 
-The method `enemyInChamber()` is both a query and a modifier, need to seperate in to two methods:
+The method `enemyInChamber()` is both a query and a modifier, need to separate into two methods:
  
 ```
-bool isEnemyinChamber(){ //Query Method
+const bool isEnemyInChamber(){ //Query Method, const helps enforce
     for(int i = 0; i < numEnemies; i++)
             if(chamber.intersects(enemy[i])){
                return true; // quit for loop
@@ -326,13 +331,13 @@ bool isEnemyinChamber(){ //Query Method
     return false;
 }
 
-void enemyMovesIntoChamber(){ //Modifer Method
+void enemyMovesIntoChamber(){ //Modifier Method
     playScaryMusic();
     health--;
 }
 
 ...
-if(isEnemyinChamber()){
+if(isEnemyInChamber()){
     enemyMovesIntoChamber();
     UserAlert("Chamber breached");
 }
