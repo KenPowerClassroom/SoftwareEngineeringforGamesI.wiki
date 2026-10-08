@@ -5,23 +5,6 @@ Refactoring is a disciplined technique for restructuring an existing body of cod
 Refactoring done well can transform
 an unintelligible mess into clean code and simple design.
 
-## Dirty Code
-
-Dirty code is the result of inexperience
-multiplied by tight deadlines,
-mismanagement, and nasty
-shortcuts taken during the
-development process.
-
-### Technical debt
-Everyone does their best to write excellent code from scratch. There probably isn’t a programmer out there who intentionally writes unclean code to the detriment of the project. But at what point does clean code become unclean?
-
-The metaphor of “technical debt” with regard to unclean code was originally suggested by Ward Cunningham.
-
-If you get a loan from a bank, this allows you to make purchases faster. You pay extra for expediting the process - you don’t just pay off the principal, but also the additional interest on the loan. Needless to say, you can even rack up so much interest that the amount of interest exceeds your total income, making full repayment impossible.
-
-The same thing can happen with code. You can temporarily speed up without writing tests for new features or cleaning up the code, but this will gradually slow your progress every day until you eventually pay off the debt by writing tests or cleaning the code.
-
 ## Clean Code
 
 **Definition:** Clean code is code whose intent is obvious to a reader other than its author. Its names say what things are and do, each function does one thing, there is no duplication, and it is backed by tests. As a result, it can be changed safely and cheaply.
@@ -40,6 +23,23 @@ of a resulting product
 *  Clean code contains a minimal number of classes and other moving parts. Minimal means no *unnecessary* classes, not as few as possible. A new class that gives a concept its own home and removes duplication (see Replace Primitive with Object) makes the code simpler overall.
 *  Clean code passes all tests.
 *  Clean code is easier and cheaper to maintain!
+
+## Dirty Code
+
+Dirty code is the result of inexperience
+multiplied by tight deadlines,
+mismanagement, and nasty
+shortcuts taken during the
+development process.
+
+### Technical debt
+Everyone does their best to write excellent code from scratch. There probably isn’t a programmer out there who intentionally writes unclean code to the detriment of the project. But at what point does clean code become unclean?
+
+The metaphor of “technical debt” with regard to unclean code was originally suggested by Ward Cunningham.
+
+If you get a loan from a bank, this allows you to make purchases faster. You pay extra for expediting the process - you don’t just pay off the principal, but also the additional interest on the loan. Needless to say, you can even rack up so much interest that the amount of interest exceeds your total income, making full repayment impossible.
+
+The same thing can happen with code. You can temporarily speed up without writing tests for new features or cleaning up the code, but this will gradually slow your progress every day until you eventually pay off the debt by writing tests or cleaning the code.
 
 # Types of refactoring
 
