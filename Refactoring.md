@@ -396,7 +396,7 @@ if(isEnemyInChamber()){
 * Let your IDE do the mechanical work.
 # Exercise
  
-The method below is called once per frame and checks whether the player has picked up a coin. Identify every code smell, name the refactoring that fixes each one, and then write the refactored version. Your version must behave exactly the same way.
+The method below is called once per frame and checks whether the player has picked up a coin. Identify every code smell, name the refactoring that fixes each one, and then write the refactored version. Your version must behave exactly the same way (a possible solution [here](https://gist.github.com/kenpower/632d04d39fa0ab451295c8e024428f63) ).
  
 ```
 int Game::check(){
