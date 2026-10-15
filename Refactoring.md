@@ -406,6 +406,7 @@ int Game::check(){
         if (!done) {
             if (coin[i].getBody().getGlobalBounds().intersects(myPlayer.getBody().getGlobalBounds())) {
                 score += 50;
+                if(score > highScore) highScore = score;
                 coin[i].setPosition(-1, -1); // hide coin
                 r = i;
                 done = true;
