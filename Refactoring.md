@@ -233,10 +233,10 @@ The main reason for extracting variables is to make a complex expression more un
 After Refactoring:
  
 ```
-                auto bulletBounds = bullet.getBody().getGlobalBounds();
-                auto followerBounds = followerEnemy[i].getBody().getGlobalBounds();
+        auto bulletBounds = bullet.getBody().getGlobalBounds();
+        auto followerBounds = followerEnemy[i].getBody().getGlobalBounds();
 		
-                if (bulletBounds.intersects(followerBounds))
+        if (bulletBounds.findIntersection(followerBounds))
 		{
 			score += 10; // 10 points every time the follower enemy is hit [magic number ???]
 			bullet.firedFalse(); //is this a good name???
@@ -244,7 +244,6 @@ After Refactoring:
 		}
 ```
  
-**SFML 3 note:** this code uses SFML 2. In SFML 3, `intersects()` was replaced by `findIntersection()`, which returns a `std::optional` holding the overlap (empty if there is none). The condition becomes `if (bulletBounds.findIntersection(followerBounds))`.
  
 ## Replace Primitive with Object
  
@@ -283,11 +282,14 @@ class Password{
  
 public:
     bool isPasswordValid() {...};
-    string printHiddenPassword(){
-       string hiddenPassword="";
-       for(int i =0; i< password.size();i++)
-           hiddenPassword+="*";
-       return hiddenPassword;
+    
+    // Masked representation – never exposes the real value
+    std::string toString() const {
+        return std::string(value.size(), '*');
+    }
+
+    friend std::ostream& operator<<(std::ostream& os, const Password& p) {
+        return os << p.toString();
     }
  
 };
@@ -340,9 +342,9 @@ Problem: Do you have a method that returns a value but also changes something?
  
 Solution: Split the method into two separate methods. As you would expect, one of them should return the value and the other performs the change.
  
-This refactoring technique implements **Command–Query Separation (CQS)**, a principle introduced by Bertrand Meyer. This principle tells us to separate code responsible for getting data from code that changes something. 
+This refactoring technique implements **Command–Query Separation (CQS)**. This principle tells us to separate code responsible for getting data from code that changes something. 
  
-Code for getting data is named a **query**. Code for changing things in the visible state of an object is named a **modifier**. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s** “side effects”**, which often leads to runtime errors.
+Code for getting data is named a **query**. Code for changing things in the visible state of an object is named a **modifier**. When a query and modifier are combined, you don’t have a way to get data without making changes to its condition. In other words, you ask a question and can change the answer even as it’s being received. This problem becomes even more severe when the person calling the query may not know about the method’s ** “side effects”**, which often leads to runtime errors.
  
 ```
 bool enemyInChamber(){
